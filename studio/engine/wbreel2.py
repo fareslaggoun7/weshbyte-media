@@ -230,3 +230,65 @@ def render(scenes, out_path, dark=False):
                 fr = z
             p.stdin.write(fr.convert('RGB').tobytes())
     p.stdin.close(); p.wait(); return out_path
+
+# ---------- image scenes (generated or licensed images) ----------
+def _rounded(im, r):
+    m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rounded_rectangle((0, 0, im.width - 1, im.height - 1), r, fill=255)
+    im = im.convert('RGBA'); im.putalpha(m); return im
+
+def _corner_badge():
+    here = os.path.dirname(os.path.abspath(__file__)) + '/'
+    mk = Image.open(here + 'W_mark_full_light.png').convert('RGBA')
+    mk = mk.resize((round(mk.width * 54 / mk.height), 54), Image.LANCZOS)
+    b = Image.new('RGBA', (mk.width + 36, mk.height + 32), (0, 0, 0, 0))
+    ImageDraw.Draw(b).rounded_rectangle((0, 0, b.width - 1, b.height - 1), 18, fill=INK + (225,))
+    b.alpha_composite(mk, (18, 16)); return b
+
+def scene_image(img_path, words, sub=None, dur=3.2, zoom=0.08):
+    """Full-bleed vertical image with a slow push-in, ink fade at the bottom,
+    the W badge in the corner and the words building over the fade (light text).
+    Word colours: pass WHITE for normal words and INK on a GREEN box for the key word."""
+    src = Image.open(img_path).convert('RGB')
+    r = max(W / src.width, H / src.height) * (1 + zoom)
+    big = src.resize((round(src.width * r), round(src.height * r)), Image.LANCZOS)
+    fade = Image.new('L', (1, H), 0)
+    for y in range(H):
+        t = (y - H * 0.45) / (H * 0.4)
+        fade.putpixel((0, y), int(235 * max(0, min(1, t)) ** 1.3))
+    fade = fade.resize((W, H)); ink = Image.new('RGBA', (W, H), INK + (255,))
+    badge_im = _corner_badge(); spr = word_sprites(words)
+    def draw(fr, t):
+        s = (1 + zoom * (t / dur)) / (1 + zoom)  # crop window shrinks over time -> slow push-in
+        cw, ch = int(W / s), int(H / s)
+        cw, ch = min(cw, big.width), min(ch, big.height)
+        x0, y0 = (big.width - cw) // 2, (big.height - ch) // 2
+        frame = big.crop((x0, y0, x0 + cw, y0 + ch)).resize((W, H), Image.BILINEAR).convert('RGBA')
+        a = ease_out(t / 0.35)
+        if a < 1: frame = frame.filter(ImageFilter.GaussianBlur((1 - a) * 10))
+        frame.paste(ink, (0, 0), fade)
+        fr.paste(frame, (0, 0))
+        fr.alpha_composite(badge_im, (60, 250))
+        yb = _place_words(fr, spr, t - 0.35, y=1240, gap=0.15)
+        if sub and t > 0.4 + 0.15 * len(spr):
+            k = ease_out((t - 0.4 - 0.15 * len(spr)) / 0.3)
+            ImageDraw.Draw(fr).text((W - 90, yb + 20 + int((1 - k) * 30)), sub, font=font(700, 46),
+                                    fill=WHITE + (int(255 * k),), anchor='ra', direction='rtl', language='ar')
+    ev = [(0.0, 'whoosh'), (0.3, 'hit')] + [(0.35 + 0.15 * i, 'tick') for i in range(len(spr))]
+    return draw, ev, dur
+
+def scene_image_card(img_path, words, dur=3.2):
+    """A non-vertical image as a floating rounded card that slides up and tilts in,
+    with the words building below it (ink text on the light background)."""
+    src = Image.open(img_path).convert('RGB'); cw = 880
+    card = _rounded(src.resize((cw, round(src.height * cw / src.width)), Image.LANCZOS), 36)
+    sh0, pad = shadowed(card, 34, (0, 30), 110)
+    spr = word_sprites(words); ch = card.height
+    def draw(fr, t):
+        a = ease_out((t - 0.05) / 0.55)
+        ang = (1 - a) * 8
+        im = sh0.rotate(ang, resample=Image.BICUBIC, expand=True)
+        x = (W - im.width) // 2; y = int(300 - pad + (1 - a) * 900)
+        fr.alpha_composite(im, (x, y))
+        _place_words(fr, spr, t - 0.5, y=330 + ch + 50, gap=0.14)
+    ev = [(0.0, 'whoosh'), (0.55, 'hit')] + [(0.5 + 0.14 * i, 'tick') for i in range(len(spr))]
+    return draw, ev, dur
