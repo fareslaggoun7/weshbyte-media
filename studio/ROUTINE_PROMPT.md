@@ -30,3 +30,14 @@ Spend money, buy credits, boost posts, change account settings, reply to comment
 ## Baseline and follower stats (added 15 Dec 2026)
 - Baseline on 15 Dec 2026, 11:32 Doha: Facebook page "WeshByte واش بايت" (page id 1233607899846687) 20 followers; Instagram @weshbyte 0 followers (168 posts).
 - Follower counts come from Composio (read only): Instagram INSTAGRAM_GET_USER_INFO (ig_user_id "me", fields followers_count) and INSTAGRAM_GET_USER_INSIGHTS; Facebook FACEBOOK_GET_PAGE_DETAILS (page_id 1233607899846687, fields followers_count) and FACEBOOK_GET_PAGE_INSIGHTS. Use them only to read stats, never to post, comment or reply.
+
+## Generated images with Gemini (added 15 Dec 2026)
+Fares wants generated images where they help, and every one must carry WeshByte's branding, logo and style.
+- Tool: Composio GEMINI_GENERATE_IMAGE with account "gemini_raised-occult" every time (his own Gemini key; never Composio's paid instant account). Model gemini-3.1-flash-image, size 1K, aspect 4:5 for feed images (9:16 for story or Reel covers). If it reports a billing, quota or paid-model error, stop using it that day and report it.
+- Where to use: at most 1-2 per day, as the main visual of the news post or the cover of the carousel. Engine cards stay the default for numbers, charts and lists.
+- Prompt in the brand style: flat editorial illustration with clean line work and soft grain; deep ink #101916 as the main background, signal green #B7F34B for the one key element (glow, cable, screen, arrow), warm white #F4F2E9 for highlights. Keep the bottom 15% calm and dark for the footer and the top corners clear for the tag. Say what it is, not what it claims (a cable on the seabed, a phone on a desk).
+- In every prompt, ask for no text, letters, numbers, logos, brand marks, watermarks or UI writing, and no real person's face. Never ask it to draw a real company's logo or product as if official.
+- Check each image before use: open it; reject it for any text or garbled letters, logos, a wrong map or anything that misstates the story. Regenerate at most twice, otherwise use an engine card.
+- Brand it, always: studio/engine/brand_overlay.py SRC OUT [--size feed|story|square] [--style band|corner] [--title "عنوان قصير"] [--tag "تصنيف"] [--source "..."] [--ai]. Band (default) puts the bilingual WeshByte lockup on an ink footer with a green line; corner puts the W badge top left for clean full-bleed images. Never post a raw generated image.
+- AI label: for a realistic image (looks like a photo of people, places, products or events), set isAiGenerated true on Instagram and pass --ai so the image itself says «صورة مولّدة بالذكاء الاصطناعي» (Buffer has no AI field for Facebook). Stylized illustrations need no label, but never present one as a photo of a real event.
+- Log the image prompt next to the post in the post log.
