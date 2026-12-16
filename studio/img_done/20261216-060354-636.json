@@ -1,0 +1,11 @@
+{
+ "request": "20261216-060354-636.json",
+ "finished": "2026-12-16T06:04:30Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-16/test_fibre.jpg",
+   "ok": false,
+   "error": "HTTP 403 error code: 1010\n"
+  }
+ ]
+}
