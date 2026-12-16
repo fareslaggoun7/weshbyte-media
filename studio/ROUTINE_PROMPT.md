@@ -31,7 +31,21 @@ Spend money, buy credits, boost posts, change account settings, reply to comment
 - Baseline on 15 Dec 2026, 11:32 Doha: Facebook page "WeshByte واش بايت" (page id 1233607899846687) 20 followers; Instagram @weshbyte 0 followers (168 posts).
 - Follower counts come from Composio (read only): Instagram INSTAGRAM_GET_USER_INFO (ig_user_id "me", fields followers_count) and INSTAGRAM_GET_USER_INSIGHTS; Facebook FACEBOOK_GET_PAGE_DETAILS (page_id 1233607899846687, fields followers_count) and FACEBOOK_GET_PAGE_INSIGHTS. Use them only to read stats, never to post, comment or reply.
 
-## Generated images with Gemini (added 15 Dec 2026)
+## Pictures with Cloudflare (from 16 Dec 2026, replaces Gemini as the picture source)
+Fares said "Switch to Cloudflare" on 16 Dec 2026 (Gemini hit his monthly spending cap). Every picture rule in the Gemini section below still holds (branding, no text/logos/faces, checking each picture, AI label), only the tool changes. Do not call Gemini unless Fares says so again.
+- Tool: studio/engine/wbcloudflare.py, free, no key needed. It pushes a request file to studio/img_requests/; the repo's GitHub Actions job "weshbyte-img" asks Fares's Cloudflare Worker (weshbyte-img, Workers AI FLUX.1 schnell, free plan) for each picture and commits the JPEGs; the script waits for studio/img_done/<request>.json (about 45 s per run).
+- Recipe (repo cloned at REPO, git identity set as in step 5, run with python3 -I):
+    import sys; sys.path.insert(0, REPO + "/studio/engine")
+    from wbcloudflare import generate, branded
+    res = generate([{"out": "media/gen/YYYY-MM-DD/<name>.jpg", "prompt": "<what it shows>"}, ...], repo=REPO)
+    # each result: {"out", "ok", "error"}; use only ok ones
+    branded(REPO + "/media/gen/YYYY-MM-DD/<name>.jpg", "<final>.jpg", size="feed", title="...", tag="...", source="...")
+- Ask for ALL of the day's pictures in one generate() call. Free limit is about 55 pictures a day; keep to 20 or fewer. If results come back with an error, try once more; if it still fails, report it and leave the picture out (never an unbranded picture).
+- Prompts: describe the scene plainly in English (a fibre cable across Sahara dunes at dusk, a phone on a café table in Algiers). generate() adds the house style and the no text/logos/faces line by itself. The model makes square 1024x1024 pictures; brand_overlay and wbreel2 crop them, so keep the subject centred.
+- AI label: these pictures often look like real photos. When one does, set isAiGenerated true on Instagram and pass --ai / ai=True so the picture says «صورة مولّدة بالذكاء الاصطناعي».
+- Where it says "Gemini image" anywhere in this prompt, read "generated picture (Cloudflare)".
+
+## Generated images with Gemini (added 15 Dec 2026; tool replaced by Cloudflare above)
 Fares wants generated images where they help, and every one must carry WeshByte's branding, logo and style.
 - Tool: Composio GEMINI_GENERATE_IMAGE with account "gemini_raised-occult" every time (his own Gemini key; never Composio's paid instant account). Model gemini-3.1-flash-image, size 1K, aspect 4:5 for feed images (9:16 for story or Reel covers). If it reports a billing, quota or paid-model error, stop using it that day and report it.
 - Every picture is generated with Gemini (Fares, 15 Dec 2026): one image per carousel slide, per Reel scene with a picture, and for each news post. No stock photos, screenshots or engine-only backgrounds as the main picture. Reuse an image only inside the same post.
