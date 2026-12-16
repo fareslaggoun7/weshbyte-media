@@ -21,8 +21,8 @@ from brand_overlay import brand
 
 # Added to every prompt: the house style, and no text/logos/faces (Meta label rules,
 # and the model draws text badly).
-STYLE = (" Editorial tech illustration, cinematic lighting, deep dark green and charcoal "
-         "palette with lime green accents, clean composition, high detail. "
+STYLE = (" Cinematic editorial photo-illustration, natural realistic colours, dark moody "
+         "shadows, a single small touch of lime green light, clean composition, high detail. "
          "No text, no letters, no numbers, no logos, no brand marks, no watermarks, "
          "no human faces.")
 
