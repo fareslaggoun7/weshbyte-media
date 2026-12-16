@@ -9,6 +9,7 @@ import glob, json, os, time, urllib.request, urllib.error
 
 WORKER = "https://weshbyte-img.weshbyte.workers.dev/"
 AUD = "weshbyte-img"
+UA = "weshbyte-studio/1.0 (+https://github.com/fareslaggoun7/weshbyte-media)"
 
 
 def oidc_token():
@@ -25,7 +26,8 @@ def make(item, token):
         body["seed"] = item["seed"]
     req = urllib.request.Request(WORKER, data=json.dumps(body).encode(), method="POST",
                                  headers={"Authorization": "Bearer " + token,
-                                          "Content-Type": "application/json"})
+                                          "Content-Type": "application/json",
+                                          "User-Agent": UA})
     with urllib.request.urlopen(req, timeout=120) as r:
         data = r.read()
     if not data.startswith(b"\xff\xd8"):
