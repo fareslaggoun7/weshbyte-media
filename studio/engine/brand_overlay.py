@@ -124,7 +124,7 @@ def brand(src, out, size='feed', title=None, tag=None, source=None, ai=False, st
     safe = 240 if size == 'story' else 0  # keep the logo above the Reels/Stories UI
     top = H - band - safe
     if title:
-        fade(img, top - 420, top, 240)
+        fade(img, top - 560, top - 120, 250)
         d = ImageDraw.Draw(img)
     d.rectangle([0, top, W, H], fill=INK)
     d.rectangle([0, top, W, top + 6], fill=GREEN)
