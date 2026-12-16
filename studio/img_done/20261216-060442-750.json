@@ -1,0 +1,11 @@
+{
+ "request": "20261216-060442-750.json",
+ "finished": "2026-12-16T06:05:11Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-16/test_fibre.jpg",
+   "ok": true,
+   "bytes": 381781
+  }
+ ]
+}
