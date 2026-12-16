@@ -8,3 +8,5 @@
 | 2026-12-16 | Reel (3 Gemini images) | IPv6 officially in service in Algeria | 17:00 | Ministry of Post and Telecommunications via APS 8 Dec | 6b2212e65737ad864466980e / 6b2212e6ff6a6920646bf5b4 | scheduled (Fares yes, Dec 16) |
 | 2026-12-16 | Reel (3 Gemini images) | New My Idoom app version | 19:30 | Ennahar Online 9 Dec | 6b2212e73bd148c2c9aa3a29 / 6b2212e739263067903fa69f | scheduled (Fares yes, Dec 16) |
 | 2026-12-16 | Reel (3 Gemini images) | Trans-Saharan fibre: Algerian section done (2,632 km) | 22:00 | Algérie360 and El Bilad, 10 Dec | 6b2212e8ff6a6920646bf5b6 / 6b2212e83bd148c2c9aa3a2c | scheduled (Fares yes, Dec 16) |
+| 2026-12-16 | Story (from Gemini pictures) | Teaser: CIB card payment limits raised | 15:00 | APS via Algérie Eco 6 Dec | IG 6b2223491052e0dcc41c916c / FB 6b22234a3926306790440c3a | draft, awaiting Fares |
+| 2026-12-16 | Story (from Gemini pictures) | Question: card or cash? | 20:30 | - | IG 6b22234a15fab30c3c5ad09f / FB 6b22234b3926306790440c3b | draft, awaiting Fares |
