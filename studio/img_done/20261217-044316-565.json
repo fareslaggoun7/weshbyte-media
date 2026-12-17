@@ -1,0 +1,81 @@
+{
+ "request": "20261217-044316-565.json",
+ "finished": "2026-12-17T04:43:53Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-17/caary_laptop.jpg",
+   "ok": true,
+   "bytes": 459743
+  },
+  {
+   "out": "media/gen/2026-12-17/caary_phone.jpg",
+   "ok": true,
+   "bytes": 380413
+  },
+  {
+   "out": "media/gen/2026-12-17/g5_tower.jpg",
+   "ok": true,
+   "bytes": 363096
+  },
+  {
+   "out": "media/gen/2026-12-17/g5_antenna.jpg",
+   "ok": true,
+   "bytes": 347897
+  },
+  {
+   "out": "media/gen/2026-12-17/g5_desert.jpg",
+   "ok": true,
+   "bytes": 386894
+  },
+  {
+   "out": "media/gen/2026-12-17/g5_phone.jpg",
+   "ok": true,
+   "bytes": 420874
+  },
+  {
+   "out": "media/gen/2026-12-17/eda_card.jpg",
+   "ok": true,
+   "bytes": 453899
+  },
+  {
+   "out": "media/gen/2026-12-17/eda_post.jpg",
+   "ok": true,
+   "bytes": 620020
+  },
+  {
+   "out": "media/gen/2026-12-17/eda_map.jpg",
+   "ok": true,
+   "bytes": 289706
+  },
+  {
+   "out": "media/gen/2026-12-17/ai_phone.jpg",
+   "ok": true,
+   "bytes": 243719
+  },
+  {
+   "out": "media/gen/2026-12-17/ai_lens.jpg",
+   "ok": true,
+   "bytes": 152777
+  },
+  {
+   "out": "media/gen/2026-12-17/ai_hands.jpg",
+   "ok": true,
+   "bytes": 353917
+  },
+  {
+   "out": "media/gen/2026-12-17/xi_phone.jpg",
+   "ok": true,
+   "bytes": 346164
+  },
+  {
+   "out": "media/gen/2026-12-17/xi_battery.jpg",
+   "ok": true,
+   "bytes": 155619
+  },
+  {
+   "out": "media/gen/2026-12-17/xi_night.jpg",
+   "ok": true,
+   "bytes": 418605
+  }
+ ]
+}
