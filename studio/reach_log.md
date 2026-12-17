@@ -4,7 +4,7 @@ Times: Doha is UTC+3, Algeria is UTC+1 (Algeria = Doha minus 2 hours). Reach and
 
 ## Best times so far (updated 17 Dec 2026)
 
-- **Reels are the only format reaching people.** Of the 22 posts sent on 15-16 Dec, the 3 Reels from 15 Dec reached 196-200 on Facebook and 26-98 on Instagram; the ChatGPT and Medusa Reels went out at 19:03 and 21:03 Algeria (21:03 and 23:03 Doha). News cards, carousels and Stories reached 0 to 1 each.
+- **Reels are the only format reaching people.** Of the 22 posts sent on 15-16 Dec, the 2 Reels from 15 Dec reached 196-200 on Facebook and 26-98 on Instagram; the ChatGPT and Medusa Reels went out at 19:03 and 21:03 Algeria (21:03 and 23:03 Doha). News cards, carousels and Stories reached 0 to 1 each.
 - **16 Dec is still incomplete:** the IPv6 Reel (15:01 Algeria) shows 14 on Facebook and 4 on Instagram so far; the 17:31 and 20:03 Reels show 0 to 1 because Meta's numbers lag about a day.
 - **Best time:** early, with only 6 Reels. Evening (19:00-21:00 Algeria) holds both strong Reels, so most Reels go there; one Reel a day tests another slot (17 Dec: 15:00 Algeria).
 - **Plan:** put Reels in 19:00-21:00 Algeria, keep one test slot a day, and judge again after 2 weeks of Reels.
