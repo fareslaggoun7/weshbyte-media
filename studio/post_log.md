@@ -10,3 +10,10 @@
 | 2026-12-16 | Reel (3 Gemini images) | Trans-Saharan fibre: Algerian section done (2,632 km) | 22:00 | Algérie360 and El Bilad, 10 Dec | 6b2212e8ff6a6920646bf5b6 / 6b2212e83bd148c2c9aa3a2c | scheduled (Fares yes, Dec 16) |
 | 2026-12-16 | Story (from Gemini pictures) | Teaser: CIB card payment limits raised | 15:00 | APS via Algérie Eco 6 Dec | IG 6b2223491052e0dcc41c916c / FB 6b22234a3926306790440c3a | draft, awaiting Fares |
 | 2026-12-16 | Story (from Gemini pictures) | Question: card or cash? | 20:30 | - | IG 6b22234a15fab30c3c5ad09f / FB 6b22234b3926306790440c3b | draft, awaiting Fares |
+| 2026-12-17 | News card (Cloudflare picture) | CAAR launches CAARy, online complaints platform | 12:30 | Financial Afrik 15 Dec (CAAR, unveiled 10 Dec) | 6b236a109e2b71323a164d3c / 6b236a104de1011d29f96304 | draft, awaiting Fares |
+| 2026-12-17 | Carousel 5 slides (Cloudflare pictures) | Mobilis 5G in figures: 3,500+ of 11,000+ sites, 35%+ coverage, Mobilis Care | 14:30 | Horizons 31 Oct (Mobilis CEO), Ecotimes DZ 2 Nov | 6b236a11df101201b0d33d07 / 6b236a117f34d5a51fd72cb0 | draft, awaiting Fares |
+| 2026-12-17 | Reel (Cloudflare pictures) | Change the post office for your Edahabia card in ECCP | 17:00 (test slot) | Algérie360 (Algérie Poste steps) | 6b236a127f34d5a51fd72ed5 / 6b236a12f2e4ce8c6e5e8fd9 | draft, awaiting Fares |
+| 2026-12-17 | Reel (Cloudflare pictures) | How to spot an AI-made video (5 signs) | 21:00 | Popular Science guide | 6b236a139e2b71323a164d46 / 6b236a139e2b71323a164d47 | draft, awaiting Fares |
+| 2026-12-17 | Reel (Cloudflare pictures) | Xiaomi 18: two 200 MP cameras, 7,250 mAh | 22:30 | Notebookcheck 10 Dec, TechNode 11 Dec | 6b236a13f2e4ce8c6e5e8fdb / 6b236a14df101201b0d33f8c | draft, awaiting Fares |
+| 2026-12-17 | Story | Teaser: CAARy news post | 15:00 | - | 6b236a147f34d5a51fd72ed7 / 6b236a14b22d0a9fb248fceb | draft, awaiting Fares |
+| 2026-12-17 | Story | Question: shared a video that turned out AI? | 20:00 | - | 6b236a154de1011d29f968e2 / 6b236a15df101201b0d33fd2 | draft, awaiting Fares |

@@ -2,14 +2,12 @@
 
 Times: Doha is UTC+3, Algeria is UTC+1 (Algeria = Doha minus 2 hours). Reach and views come from Buffer's per-post metrics, which Meta refreshes about once a day, so posts from the last 24 hours show 0 or partial numbers.
 
-## Best times so far (updated 16 Dec 2026)
+## Best times so far (updated 17 Dec 2026)
 
-- **The data can't pick a best time yet.** 356 sent posts since 09 Sep 2026 (182 Facebook, 174 Instagram) reached 47 and 85 people in total. The best single post reached 7 people. Most hours have 0 to 2 people of reach, so the gaps between hours are noise, not a pattern.
-- **Weak hints only (Algeria time):** Instagram did a little better at 09:00-11:59 and 19:00-19:59; Facebook a little better at 13:00-17:59. Each hint rests on 1 to 9 people.
-- **Format:** the 2 Reels and 4 carousels are too few to judge. The first Instagram Reel (15 Dec, 19:04 Algeria) is already the best Instagram post ever, with 5 people and 8 views after a few hours.
-- **Topic:** world tech news and Algerian news reached about the same (both near zero).
-- **Why so low:** the pages had almost no followers (Facebook 20, Instagram 0 on 15 Dec), posts were mostly single images, and almost nothing was posted between 18 Oct and 14 Dec. With no audience, the hour of posting barely matters yet.
-- **Plan until the data says more:** keep spreading posts between 10:00 and 22:00 Algeria time (12:00 to 00:00 Doha), move the slots around from day to day, and judge again once there are 2 weeks of Reels and carousels with real reach. The daily run adds each new post below and updates this section.
+- **Reels are the only format reaching people.** Of the 22 posts sent on 15-16 Dec, the 3 Reels from 15 Dec reached 196-200 on Facebook and 26-98 on Instagram; the ChatGPT and Medusa Reels went out at 19:03 and 21:03 Algeria (21:03 and 23:03 Doha). News cards, carousels and Stories reached 0 to 1 each.
+- **16 Dec is still incomplete:** the IPv6 Reel (15:01 Algeria) shows 14 on Facebook and 4 on Instagram so far; the 17:31 and 20:03 Reels show 0 to 1 because Meta's numbers lag about a day.
+- **Best time:** early, with only 6 Reels. Evening (19:00-21:00 Algeria) holds both strong Reels, so most Reels go there; one Reel a day tests another slot (17 Dec: 15:00 Algeria).
+- **Plan:** put Reels in 19:00-21:00 Algeria, keep one test slot a day, and judge again after 2 weeks of Reels.
 
 ## Reach by Algeria-time slot (all sent posts)
 
@@ -403,15 +401,29 @@ Topic type is a rough split: 'Algeria' when the caption names Algeria or an Alge
 | 2026-10-17 | 20:30 | 18:30 | Sat | Instagram | image | world | 🎵 يوتيوب ميوزك يضيف وسومًا للأغاني المولّدة بالذكاء الاصطناعي | 0 | 0 | 0 | 2026-12-15 |
 | 2026-11-21 | 09:45 | 07:45 | Sat | Facebook | image | world | ⌚ فيتبيت توقف التطبيقات وأوجه الساعة من الطرف الثالث على بعض الساعات | 1 | 1 | 0 | 2026-12-15 |
 | 2026-11-21 | 09:45 | 07:45 | Sat | Instagram | image | world | ⌚ فيتبيت توقف التطبيقات وأوجه الساعة من الطرف الثالث على بعض الساعات | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 14:01 | 12:01 | Tue | Facebook | carousel | world | 🤖 Google طلقت Agent جديد في Gemini يخدم في بلاصتك | 1 | 1 | 0 | 2026-12-15 |
-| 2026-12-15 | 14:01 | 12:01 | Tue | Instagram | carousel | world | 🤖 Google طلقت Agent جديد في Gemini يخدم في بلاصتك | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 16:01 | 14:01 | Tue | Facebook | image | world | 🎮 إكس بوكس تعترف: وقّفنا حسابات بالغلط بسبب GTA VI | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 16:01 | 14:01 | Tue | Instagram | image | world | 🎮 إكس بوكس تعترف: وقّفنا حسابات بالغلط بسبب GTA VI | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 18:30 | 16:30 | Tue | Facebook | image | Algeria | 📶 شكون أسرع متعامل في نوفمبر؟ | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 18:31 | 16:31 | Tue | Instagram | image | Algeria | 📶 شكون أسرع متعامل في نوفمبر؟ | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 21:03 | 19:03 | Tue | Facebook | reel | world | 🖥️ ChatGPT ولا يخدم على الماك تاعك بالصوت! | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 21:04 | 19:04 | Tue | Instagram | reel | world | 🖥️ ChatGPT ولا يخدم على الماك تاعك بالصوت! | 5 | 8 | 0 | 2026-12-15 |
-| 2026-12-15 | 23:02 | 21:02 | Tue | Facebook | reel | Algeria | 🌊 كابل بحري جديد يربط الجزائر بأوروبا… واش يتبدل؟ | 0 | 0 | 0 | 2026-12-15 |
-| 2026-12-15 | 23:03 | 21:03 | Tue | Instagram | reel | Algeria | 🌊 كابل بحري جديد يربط الجزائر بأوروبا… واش يتبدل؟ | 0 | 0 | 0 | 2026-12-15 |
+| 2026-12-15 | 14:01 | 12:01 | Tue | Facebook | carousel | world | 🤖 Google طلقت Agent جديد في Gemini يخدم في بلاصتك | 1 | 1 | 0 | 2026-12-17 |
+| 2026-12-15 | 14:01 | 12:01 | Tue | Instagram | carousel | world | 🤖 Google طلقت Agent جديد في Gemini يخدم في بلاصتك | 1 | 2 | 0 | 2026-12-17 |
+| 2026-12-15 | 16:01 | 14:01 | Tue | Facebook | image | world | 🎮 إكس بوكس تعترف: وقّفنا حسابات بالغلط بسبب GTA VI | 0 | 0 | 0 | 2026-12-17 |
+| 2026-12-15 | 16:01 | 14:01 | Tue | Instagram | image | world | 🎮 إكس بوكس تعترف: وقّفنا حسابات بالغلط بسبب GTA VI | 1 | 1 | 0 | 2026-12-17 |
+| 2026-12-15 | 18:30 | 16:30 | Tue | Facebook | image | Algeria | 📶 شكون أسرع متعامل في نوفمبر؟ | 0 | 0 | 0 | 2026-12-17 |
+| 2026-12-15 | 18:31 | 16:31 | Tue | Instagram | image | Algeria | 📶 شكون أسرع متعامل في نوفمبر؟ | 1 | 2 | 0 | 2026-12-17 |
+| 2026-12-15 | 21:03 | 19:03 | Tue | Facebook | image | world | 🖥️ ChatGPT ولا يخدم على الماك تاعك بالصوت! | 200 | 215 | 0 | 2026-12-17 |
+| 2026-12-15 | 21:04 | 19:04 | Tue | Instagram | image | world | 🖥️ ChatGPT ولا يخدم على الماك تاعك بالصوت! | 26 | 40 | 0 | 2026-12-17 |
+| 2026-12-15 | 23:02 | 21:02 | Tue | Facebook | image | Algeria | 🌊 كابل بحري جديد يربط الجزائر بأوروبا… واش يتبدل؟ | 196 | 220 | 2 | 2026-12-17 |
+| 2026-12-15 | 23:03 | 21:03 | Tue | Instagram | image | Algeria | 🌊 كابل بحري جديد يربط الجزائر بأوروبا… واش يتبدل؟ | 98 | 112 | 2 | 2026-12-17 |
+| 2026-12-16 | 20:31 | 18:31 | Wed | Facebook | image | Algeria |  | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 15:01 | 13:01 | Wed | Facebook | image | Algeria |  | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 20:32 | 18:32 | Wed | Instagram | image | Algeria |  | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 15:02 | 13:02 | Wed | Instagram | image | Algeria |  | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 22:04 | 20:04 | Wed | Instagram | image | Algeria | 🏜️ الجزائر كمّلت حصتها من كابل الألياف البصرية العابر للصحراء | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 22:03 | 20:03 | Wed | Facebook | image | Algeria | 🏜️ الجزائر كمّلت حصتها من كابل الألياف البصرية العابر للصحراء | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 19:32 | 17:32 | Wed | Instagram | image | world | 📲 My Idoom تبدّل! نسخة جديدة من تطبيق اتصالات الجزائر | 1 | 1 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 19:31 | 17:31 | Wed | Facebook | image | world | 📲 My Idoom تبدّل! نسخة جديدة من تطبيق اتصالات الجزائر | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 17:01 | 15:01 | Wed | Facebook | image | Algeria | 🌐 الجزائر دخلت عهد IPv6… واش يعني هذا؟ | 14 | 136 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 17:03 | 15:03 | Wed | Instagram | image | Algeria | 🌐 الجزائر دخلت عهد IPv6… واش يعني هذا؟ | 4 | 14 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 14:30 | 12:30 | Wed | Facebook | carousel | Algeria | 💳 سقف الدفع بالبطاقة البنكية ارتفع… شحال ولّى؟ | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 14:32 | 12:32 | Wed | Instagram | carousel | Algeria | 💳 سقف الدفع بالبطاقة البنكية ارتفع… شحال ولّى؟ | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 12:30 | 10:30 | Wed | Facebook | image | Algeria | 🏧 تعبئة رصيد التيليفون ولات من الشباك الآلي تاع البريد | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
+| 2026-12-16 | 12:30 | 10:30 | Wed | Instagram | image | Algeria | 🏧 تعبئة رصيد التيليفون ولات من الشباك الآلي تاع البريد | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
 
 Engagements = reactions + comments + shares + saves + clicks. One Facebook post (10 Sep, 17:38 Algeria) shows 63 engagements with 0 reach and 9 impressions in Meta's numbers; treat that row as a data glitch.
