@@ -1,0 +1,36 @@
+{
+ "request": "20261217-044414-676.json",
+ "finished": "2026-12-17T04:44:33Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-17/caary_laptop2.jpg",
+   "ok": true,
+   "bytes": 378534
+  },
+  {
+   "out": "media/gen/2026-12-17/eda_post2.jpg",
+   "ok": true,
+   "bytes": 710905
+  },
+  {
+   "out": "media/gen/2026-12-17/eda_card2.jpg",
+   "ok": true,
+   "bytes": 490700
+  },
+  {
+   "out": "media/gen/2026-12-17/eda_map2.jpg",
+   "ok": true,
+   "bytes": 197007
+  },
+  {
+   "out": "media/gen/2026-12-17/g5_phone2.jpg",
+   "ok": true,
+   "bytes": 388561
+  },
+  {
+   "out": "media/gen/2026-12-17/xi_phone2.jpg",
+   "ok": true,
+   "bytes": 102704
+  }
+ ]
+}
