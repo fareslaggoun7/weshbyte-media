@@ -1,0 +1,76 @@
+{
+ "request": "20261218-041647-480.json",
+ "finished": "2026-12-18T04:17:29Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-18/djz_desk.jpg",
+   "ok": true,
+   "bytes": 536187
+  },
+  {
+   "out": "media/gen/2026-12-18/djz_scooter.jpg",
+   "ok": true,
+   "bytes": 595397
+  },
+  {
+   "out": "media/gen/2026-12-18/djz_meeting.jpg",
+   "ok": true,
+   "bytes": 341180
+  },
+  {
+   "out": "media/gen/2026-12-18/drone_lab.jpg",
+   "ok": true,
+   "bytes": 427831
+  },
+  {
+   "out": "media/gen/2026-12-18/drone_parts.jpg",
+   "ok": true,
+   "bytes": 415001
+  },
+  {
+   "out": "media/gen/2026-12-18/drone_farm.jpg",
+   "ok": true,
+   "bytes": 432933
+  },
+  {
+   "out": "media/gen/2026-12-18/drone_dusk.jpg",
+   "ok": true,
+   "bytes": 336517
+  },
+  {
+   "out": "media/gen/2026-12-18/speed_phone.jpg",
+   "ok": true,
+   "bytes": 259851
+  },
+  {
+   "out": "media/gen/2026-12-18/ado_desk.jpg",
+   "ok": true,
+   "bytes": 168428
+  },
+  {
+   "out": "media/gen/2026-12-18/ado_toggle.jpg",
+   "ok": true,
+   "bytes": 141214
+  },
+  {
+   "out": "media/gen/2026-12-18/ado_camera.jpg",
+   "ok": true,
+   "bytes": 467279
+  },
+  {
+   "out": "media/gen/2026-12-18/ef_phone.jpg",
+   "ok": true,
+   "bytes": 361344
+  },
+  {
+   "out": "media/gen/2026-12-18/ef_sofa.jpg",
+   "ok": true,
+   "bytes": 291090
+  },
+  {
+   "out": "media/gen/2026-12-18/ef_ball.jpg",
+   "ok": true,
+   "bytes": 382377
+  }
+ ]
+}
