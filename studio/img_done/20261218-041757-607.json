@@ -1,0 +1,11 @@
+{
+ "request": "20261218-041757-607.json",
+ "finished": "2026-12-18T04:18:17Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-18/ado_camera2.jpg",
+   "ok": true,
+   "bytes": 420817
+  }
+ ]
+}
