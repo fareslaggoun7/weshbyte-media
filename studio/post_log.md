@@ -17,3 +17,10 @@
 | 2026-12-17 | Reel (Cloudflare pictures) | Xiaomi 18: two 200 MP cameras, 7,250 mAh | 22:30 | Notebookcheck 10 Dec, TechNode 11 Dec | 6b236a13f2e4ce8c6e5e8fdb / 6b236a14df101201b0d33f8c | scheduled (Fares yes, Dec 17) |
 | 2026-12-17 | Story | Teaser: CAARy news post | 15:00 | - | 6b236a147f34d5a51fd72ed7 / 6b236a14b22d0a9fb248fceb | scheduled (Fares yes, Dec 17) |
 | 2026-12-17 | Story | Question: shared a video that turned out AI? | 20:00 | - | 6b236a154de1011d29f968e2 / 6b236a15df101201b0d33fd2 | scheduled (Fares yes, Dec 17) |
+| 2026-12-18 | News card (Cloudflare picture) | Djezzy and NESDA framework agreement for micro-enterprises | 12:00 | Algérie Eco 14 Dec | 6b24b4f7c0c7ba1de1777460 / 6b24b4f8c0c7ba1de1777461 | draft, awaiting Fares |
+| 2026-12-18 | Reel (Cloudflare pictures) | CRTI SKY-TEC gets first national drone-manufacturing licence | 13:30 (test slot) | Algérie Eco 13 Dec (Higher Education ministry statement via APS) | 6b24b4f89ad967ec1eef28f8 / 6b24b4f8fe56bf747ce9ab76 | draft, awaiting Fares |
+| 2026-12-18 | Carousel 5 slides (Cloudflare pictures) | This week in Algerian tech: drones, Djezzy-NESDA, Mobilis 5GMARK November | 16:30 | Algérie Eco 13-14 Dec, APS 10 Dec | 6b24b4f94487d8c9692000d0 / 6b24b4f94487d8c9692000d1 | draft, awaiting Fares |
+| 2026-12-18 | Story | Teaser: first Algerian-made drone licence | 17:00 | - | 6b24b4fb1944729d88ab242c / 6b24b4fbfe56bf747ce9ac77 | draft, awaiting Fares |
+| 2026-12-18 | Reel (Cloudflare pictures) | Turn off generative AI in Photoshop 28.1 / Lightroom 10.1 | 20:00 | Adobe blog 16 Dec (via ppc.land) | 6b24b4f91944729d88ab2429 / 6b24b4fa9ad967ec1eef28fa | draft, awaiting Fares |
+| 2026-12-18 | Story | Question: Photoshop AI, turn it off or keep it? | 21:30 | - | 6b24b4fb4487d8c9692000d7 / 6b24b4fcc0c7ba1de1777638 | draft, awaiting Fares |
+| 2026-12-18 | Reel (Cloudflare pictures) | eFootball v5.4.0 changes | 22:30 | Konami v5.4.0 information page | 6b24b4fa4487d8c9692000d4 / 6b24b4fa4487d8c9692000d5 | draft, awaiting Fares |
