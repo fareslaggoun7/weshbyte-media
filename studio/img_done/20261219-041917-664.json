@@ -1,0 +1,31 @@
+{
+ "request": "20261219-041917-664.json",
+ "finished": "2026-12-19T04:21:50Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-19/arp_folders2.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-19/cash_keys2.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-19/cc_cafe2.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-19/doc_counter2.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-19/ks_laptop2.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  }
+ ]
+}
