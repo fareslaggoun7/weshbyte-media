@@ -1,0 +1,91 @@
+{
+ "request": "20261219-041739-535.json",
+ "finished": "2026-12-19T04:18:43Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-19/doc_counter.jpg",
+   "ok": true,
+   "bytes": 411661
+  },
+  {
+   "out": "media/gen/2026-12-19/doc_wait.jpg",
+   "ok": true,
+   "bytes": 438621
+  },
+  {
+   "out": "media/gen/2026-12-19/arp_highway.jpg",
+   "ok": true,
+   "bytes": 438229
+  },
+  {
+   "out": "media/gen/2026-12-19/arp_dash.jpg",
+   "ok": true,
+   "bytes": 271761
+  },
+  {
+   "out": "media/gen/2026-12-19/arp_desert.jpg",
+   "ok": true,
+   "bytes": 353224
+  },
+  {
+   "out": "media/gen/2026-12-19/arp_folders.jpg",
+   "ok": true,
+   "bytes": 397146
+  },
+  {
+   "out": "media/gen/2026-12-19/cash_keys.jpg",
+   "ok": true,
+   "bytes": 372495
+  },
+  {
+   "out": "media/gen/2026-12-19/cash_algiers.jpg",
+   "ok": true,
+   "bytes": 476814
+  },
+  {
+   "out": "media/gen/2026-12-19/cash_gold.jpg",
+   "ok": true,
+   "bytes": 677123
+  },
+  {
+   "out": "media/gen/2026-12-19/cash_gavel.jpg",
+   "ok": true,
+   "bytes": 391081
+  },
+  {
+   "out": "media/gen/2026-12-19/cash_terminal.jpg",
+   "ok": true,
+   "bytes": 434920
+  },
+  {
+   "out": "media/gen/2026-12-19/cc_cafe.jpg",
+   "ok": true,
+   "bytes": 538260
+  },
+  {
+   "out": "media/gen/2026-12-19/cc_rooftop.jpg",
+   "ok": true,
+   "bytes": 363562
+  },
+  {
+   "out": "media/gen/2026-12-19/cc_laptop.jpg",
+   "ok": true,
+   "bytes": 223409
+  },
+  {
+   "out": "media/gen/2026-12-19/ks_server.jpg",
+   "ok": true,
+   "bytes": 297319
+  },
+  {
+   "out": "media/gen/2026-12-19/ks_laptop.jpg",
+   "ok": true,
+   "bytes": 511334
+  },
+  {
+   "out": "media/gen/2026-12-19/ks_padlock.jpg",
+   "ok": true,
+   "bytes": 384036
+  }
+ ]
+}
