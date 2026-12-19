@@ -24,3 +24,10 @@
 | 2026-12-18 | Reel (Cloudflare pictures) | Turn off generative AI in Photoshop 28.1 / Lightroom 10.1 | 20:00 | Adobe blog 16 Dec (via ppc.land) | 6b24b4f91944729d88ab2429 / 6b24b4fa9ad967ec1eef28fa | scheduled (Fares yes, Dec 18) |
 | 2026-12-18 | Story | Question: Photoshop AI, turn it off or keep it? | 21:30 | - | 6b24b4fb4487d8c9692000d7 / 6b24b4fcc0c7ba1de1777638 | scheduled (Fares yes, Dec 18) |
 | 2026-12-18 | Reel (Cloudflare pictures) | eFootball v5.4.0 changes | 22:30 | Konami v5.4.0 information page | 6b24b4fa4487d8c9692000d4 / 6b24b4fa4487d8c9692000d5 | scheduled (Fares yes, Dec 18) |
+| 2026-12-19 | News card (Cloudflare picture) | Digital-portal documents are e-signed; no reason to refuse them | 12:30 | TSA 17 Dec (High Commissioner for Digitization at APN, 15 Dec) | 6b2607b8a35e6e409d9da666 / 6b2607b8b69b913abb9fa931 | draft |
+| 2026-12-19 | Story | Teaser: 411 M DA operator fines | 16:30 | - | 6b2607bb87352906befcf694 / 6b2607bcd0c4ec9f2a374fbb | draft |
+| 2026-12-19 | Reel (Cloudflare pictures) | ARPCE fines Mobilis, Ooredoo, Djezzy 411 M DA | 17:00 (test slot) | ARPCE statement 17 Dec | 6b2607b8b69b913abb9fa932 / 6b2607b94d1fecd24a866feb | draft |
+| 2026-12-19 | Carousel 5 slides (Cloudflare pictures) | What can no longer be paid in cash (decree 26-396) | 20:00 (test slot for carousels) | Algérie Eco 16 Dec (JO no. 87) | 6b2607b9d0c4ec9f2a374dda / 6b2607bab69b913abb9fa933 | draft |
+| 2026-12-19 | Reel (Cloudflare pictures) | CapCut auto captions, 4 steps | 21:00 | CapCut help page | 6b2607ba4d1fecd24a866fec / 6b2607ba87352906befcf676 | draft |
+| 2026-12-19 | Story | Poll: network on the road | 21:45 | - | 6b2607bc26775268ff27ac42 / 6b2607bcb69b913abb9fa955 | draft |
+| 2026-12-19 | Reel (Cloudflare pictures) | Kaspersky: AI attack trends for 2027 | 22:30 | Kaspersky press release 30 Nov | 6b2607bb87352906befcf693 / 6b2607bbb69b913abb9fa953 | draft |
