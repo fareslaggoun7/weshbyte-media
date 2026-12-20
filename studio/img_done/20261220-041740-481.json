@@ -1,0 +1,86 @@
+{
+ "request": "20261220-041740-481.json",
+ "finished": "2026-12-20T04:18:31Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-20/wai_hall.jpg",
+   "ok": true,
+   "bytes": 531419
+  },
+  {
+   "out": "media/gen/2026-12-20/wai_city.jpg",
+   "ok": true,
+   "bytes": 465013
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_sofa.jpg",
+   "ok": true,
+   "bytes": 522522
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_room.jpg",
+   "ok": true,
+   "bytes": 315023
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_hand.jpg",
+   "ok": true,
+   "bytes": 378457
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_hourglass.jpg",
+   "ok": true,
+   "bytes": 421499
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_blanket.jpg",
+   "ok": true,
+   "bytes": 285940
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_bedside.jpg",
+   "ok": true,
+   "bytes": 304128
+  },
+  {
+   "out": "media/gen/2026-12-20/fl_clock.jpg",
+   "ok": true,
+   "bytes": 320385
+  },
+  {
+   "out": "media/gen/2026-12-20/ue_desk.jpg",
+   "ok": true,
+   "bytes": 404784
+  },
+  {
+   "out": "media/gen/2026-12-20/ue_pad.jpg",
+   "ok": true,
+   "bytes": 168598
+  },
+  {
+   "out": "media/gen/2026-12-20/ue_keys.jpg",
+   "ok": true,
+   "bytes": 209159
+  },
+  {
+   "out": "media/gen/2026-12-20/ea_stadium.jpg",
+   "ok": true,
+   "bytes": 398308
+  },
+  {
+   "out": "media/gen/2026-12-20/ea_pad.jpg",
+   "ok": true,
+   "bytes": 261613
+  },
+  {
+   "out": "media/gen/2026-12-20/ea_tower.jpg",
+   "ok": true,
+   "bytes": 353891
+  },
+  {
+   "out": "media/gen/2026-12-20/st_living.jpg",
+   "ok": true,
+   "bytes": 414096
+  }
+ ]
+}
