@@ -31,10 +31,10 @@
 | 2026-12-19 | Reel (Cloudflare pictures) | CapCut auto captions, 4 steps | 21:00 | CapCut help page | 6b2607ba4d1fecd24a866fec / 6b2607ba87352906befcf676 | scheduled (Fares yes, Dec 19) |
 | 2026-12-19 | Story | Poll: network on the road | 21:45 | - | 6b2607bc26775268ff27ac42 / 6b2607bcb69b913abb9fa955 | scheduled (Fares yes, Dec 19) |
 | 2026-12-19 | Reel (Cloudflare pictures) | Kaspersky: AI attack trends for 2027 | 22:30 | Kaspersky press release 30 Nov | 6b2607bb87352906befcf693 / 6b2607bbb69b913abb9fa953 | scheduled (Fares yes, Dec 19) |
-| 2026-12-20 | News card (Cloudflare picture) | Algeria at WAICO's first council session, Shanghai | 12:30 | Echorouk 19 Dec (El Bilad) | 6b2757daba690c34a11ca7e1 / 6b2757dacdca2b4c2a5bd779 | draft |
-| 2026-12-20 | Carousel 6 slides (Cloudflare pictures) | Google Family Link for the winter break, 4 steps | 14:30 | Google Family Link help; El Bilad 5 Oct (break dates) | 6b2757db425e7504c47d97d5 / 6b2757dbc7a6e541bd0ccf3a | draft |
-| 2026-12-20 | Reel 12 s (Cloudflare pictures) | Unreal Engine 5.9: no seat licence under $10M | 15:00 (test slot) | Unreal Engine EULA news, 10 Dec | 6b2757dc425e7504c47d97d6 / 6b2757dcba690c34a11ca841 | draft |
-| 2026-12-20 | Story | Teaser: tonight's kid-phone Reel | 18:30 | - | 6b2757ddcdca2b4c2a5bd7b8 / 6b2757dd425e7504c47d97d7 | draft |
-| 2026-12-20 | Reel 14 s (Cloudflare pictures) | 3 Family Link settings for the winter break | 21:00 | Google Family Link help | 6b2757ddba690c34a11ca8b2 / 6b2757ddcdca2b4c2a5bd85e | draft |
-| 2026-12-20 | Story | Poll: kids' phone time in the break | 22:00 | - | 6b2757decdca2b4c2a5bd85f / 6b2757dec7a6e541bd0ccf3c | draft |
-| 2026-12-20 | Reel 13 s (Cloudflare pictures) | EA to join PIF's Savvy Entertainment | 22:30 | PIF press release 16 Dec | 6b2757de425e7504c47d97d8 / 6b2757df8853afb10b08212f | draft |
+| 2026-12-20 | News card (Cloudflare picture) | Algeria at WAICO's first council session, Shanghai | 12:30 | Echorouk 19 Dec (El Bilad) | 6b2757daba690c34a11ca7e1 / 6b2757dacdca2b4c2a5bd779 | scheduled (Fares yes, Dec 20) |
+| 2026-12-20 | Carousel 6 slides (Cloudflare pictures) | Google Family Link for the winter break, 4 steps | 14:30 | Google Family Link help; El Bilad 5 Oct (break dates) | 6b2757db425e7504c47d97d5 / 6b2757dbc7a6e541bd0ccf3a | scheduled (Fares yes, Dec 20) |
+| 2026-12-20 | Reel 12 s (Cloudflare pictures) | Unreal Engine 5.9: no seat licence under $10M | 15:00 (test slot) | Unreal Engine EULA news, 10 Dec | 6b2757dc425e7504c47d97d6 / 6b2757dcba690c34a11ca841 | scheduled (Fares yes, Dec 20) |
+| 2026-12-20 | Story | Teaser: tonight's kid-phone Reel | 18:30 | - | 6b2757ddcdca2b4c2a5bd7b8 / 6b2757dd425e7504c47d97d7 | scheduled (Fares yes, Dec 20) |
+| 2026-12-20 | Reel 14 s (Cloudflare pictures) | 3 Family Link settings for the winter break | 21:00 | Google Family Link help | 6b2757ddba690c34a11ca8b2 / 6b2757ddcdca2b4c2a5bd85e | scheduled (Fares yes, Dec 20) |
+| 2026-12-20 | Story | Poll: kids' phone time in the break | 22:00 | - | 6b2757decdca2b4c2a5bd85f / 6b2757dec7a6e541bd0ccf3c | scheduled (Fares yes, Dec 20) |
+| 2026-12-20 | Reel 13 s (Cloudflare pictures) | EA to join PIF's Savvy Entertainment | 22:30 | PIF press release 16 Dec | 6b2757de425e7504c47d97d8 / 6b2757df8853afb10b08212f | scheduled (Fares yes, Dec 20) |
