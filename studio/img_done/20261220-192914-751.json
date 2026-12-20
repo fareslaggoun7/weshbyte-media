@@ -1,0 +1,11 @@
+{
+ "request": "20261220-192914-751.json",
+ "finished": "2026-12-20T19:29:39Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-20/av_signing2.jpg",
+   "ok": true,
+   "bytes": 428185
+  }
+ ]
+}
