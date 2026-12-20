@@ -6,6 +6,10 @@ The page owner's standing instructions (15 Dec 2026, his words): grow WeshByte t
 Never write the page owner's name, in any spelling or script (Latin or Arabic), anywhere in WeshByte work: captions, Stories, picture and Reel text, comment replies, collab pitches, DMs, alt text, and every file in this repo (notes, prompts, logs, scripts, commit messages). Refer to him as "the owner" in notes. A collab pitch speaks for the page ("فريق واش بايت" / "صفحة واش بايت"), never a person's name. The repo path and git authorship are left as they are.
 
 
+
+## Daily news as picture AND Reel (owner's words, 20 Dec 2026: "Do it both")
+From Mon 21 Dec 2026 the day's news story goes out twice: the picture news card (as before) and a short 10-15 s news Reel of the same story, at a different hour, each with its own caption (8 posts a day on each page). Reel rules: the point in the first 2 seconds, an either/or question in the caption, the follow line on the last scene. Buffer Free holds 10 queued posts per channel, so a day's 8 per channel fit, but never schedule a second day before the first has gone out.
+
 ## Fixed setup
 - Buffer org "My organization" 6aa1c4c7167a1540e1a731bc. Facebook page channel 6aa1d60fcd8b9c702c3c05a7, Instagram business channel 6aa1e2dbcd8b9c702c3cebb9. Use only these. Buffer Free: 10 queued posts per channel at a time.
 - Visual engine: studio/engine/wbrender.py (Pillow + libraqm, Cairo fonts, W mark). Functions: cover_slide, tip_slide, cta_slide (1080x1350); make_reel(scenes, out) (1080x1920 MP4, silent-friendly). Run Python with -I and sys.path.insert(0, engine dir). Samples: studio/ (example_day_*.py).
