@@ -1,0 +1,16 @@
+{
+ "request": "20261220-192753-477.json",
+ "finished": "2026-12-20T19:28:49Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-20/av_signing.jpg",
+   "ok": true,
+   "bytes": 563773
+  },
+  {
+   "out": "media/gen/2026-12-20/av_booth.jpg",
+   "ok": true,
+   "bytes": 486086
+  }
+ ]
+}
