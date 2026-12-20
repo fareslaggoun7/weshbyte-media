@@ -427,3 +427,21 @@ Topic type is a rough split: 'Algeria' when the caption names Algeria or an Alge
 | 2026-12-16 | 12:30 | 10:30 | Wed | Instagram | image | Algeria | 🏧 تعبئة رصيد التيليفون ولات من الشباك الآلي تاع البريد | 0 | 0 | 0 | 2026-12-17 (under 24 h) |
 
 Engagements = reactions + comments + shares + saves + clicks. One Facebook post (10 Sep, 17:38 Algeria) shows 63 engagements with 0 reach and 9 impressions in Meta's numbers; treat that row as a data glitch.
+
+## Reels, read 20 Dec 2026 (numbers at least 24 h old; from the Sunday morning review)
+
+| Date | Algeria time | Reel | FB reach | IG reach | IG views | Note |
+|---|---|---|---|---|---|---|
+| 2026-12-16 | 15:01 | IPv6 | 232 | 92 | 133 | longest watch, 9.8 s average; 1 IG save |
+| 2026-12-16 | 17:31 | My Idoom | 218 | 53 | 70 | |
+| 2026-12-16 | 20:03 | Trans-Saharan fibre | 226 | 114 | 143 | |
+| 2026-12-17 | 15:01 | Edahabia ECCP | 205 | 9 | 12 | |
+| 2026-12-17 | 19:04 | Spot an AI video | 203 | 107 | 135 | |
+| 2026-12-17 | 20:31 | Xiaomi 18 | 193 | 105 | 133 | 5 IG likes |
+| 2026-12-18 | 11:30 | Drone licence | 232 | 16 | 17 | |
+| 2026-12-18 | 18:03 | Photoshop AI | 209 | 11 | 14 | |
+| 2026-12-18 | 20:31 | eFootball | 195 | 96 | 103 | |
+
+17-18 Dec: CAARy and Djezzy-NESDA news cards, Mobilis 5G and weekly carousels, and 4 Stories all reached 0.
+
+Week so far: FB Reels reach 193-232 whatever the hour; IG Reels do best at 19:00-20:30 Algeria (96-114 for 4 of 5); daytime IG Reels weak. Pictures, carousels and Stories 0-1. Most Reels hold 3-7 s. Followers 20 Dec: FB 21, IG 0.
