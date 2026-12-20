@@ -1,7 +1,7 @@
 """Free pictures for the studio from Cloudflare Workers AI (FLUX.1 schnell).
 
 How it works: this script pushes a request file to studio/img_requests/ in the
-weshbyte-media repo. The GitHub Actions job "weshbyte-img" asks Fares's private
+weshbyte-media repo. The GitHub Actions job "weshbyte-img" asks the owner's private
 Cloudflare Worker for each picture (only this repo's Actions runs on main may call it),
 commits the JPEGs under media/, and writes a result to studio/img_done/. This script
 waits for that result with git pull. No key or token is needed anywhere.

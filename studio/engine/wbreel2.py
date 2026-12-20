@@ -1,4 +1,4 @@
-"""WeshByte Reel v2: kinetic-typography motion design (style taken from Fares's 5 reference Reels, Dec 2026).
+"""WeshByte Reel v2: kinetic-typography motion design (style taken from the owner's 5 reference Reels, Dec 2026).
 Light editorial background, big lime accent shapes, word-by-word reveals with mixed sizes,
 floating cards with soft shadows, phone mockups, whoosh/hit sound effects on every entrance, a generated bass bed.
 Everything is generated here: no third-party footage, logos or music."""
