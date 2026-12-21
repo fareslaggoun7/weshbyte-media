@@ -1,0 +1,89 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2026-12-21/sj_laptop.jpg",
+   "prompt": "A laptop with a softly glowing plain green screen on an office desk beside a neat stack of closed blank folders, evening light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_window.jpg",
+   "prompt": "A quiet empty office by a large window overlooking white Algiers buildings at dusk, desk and chair, warm lamp. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_hourglass.jpg",
+   "prompt": "A glass hourglass with glowing green sand on a dark wooden desk, dramatic side light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_upload.jpg",
+   "prompt": "A laptop on a desk with a single glowing green upward arrow shape on a dark screen, dim office. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_door.jpg",
+   "prompt": "A closed wooden office door at the end of an empty corridor with a row of empty waiting chairs, soft light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/cd_blocks.jpg",
+   "prompt": "Small child hands on a laptop keyboard, the screen shows colourful puzzle-like block shapes, cosy home, warm light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/cd_robot.jpg",
+   "prompt": "A small cute wheeled toy robot kit on a kitchen table with a few loose parts, morning light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/cd_tablet.jpg",
+   "prompt": "A tablet with a softly glowing blank screen on a cushion in a cosy room at winter dusk, blanket and mug nearby. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/av_cowork.jpg",
+   "prompt": "An empty coworking space at night with laptops on long tables and a green desk lamp glowing. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/av_rocket.jpg",
+   "prompt": "A small folded paper rocket standing on a wooden desk beside a laptop, warm light, shallow depth of field. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/av_hall.jpg",
+   "prompt": "An empty exhibition hall aisle with plain blank white stands and spotlights, no signs. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/mu_bed.jpg",
+   "prompt": "A smartphone lying on a bed at night, the screen shows a few abstract green chat bubbles with no words, dim bedroom. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/mu_link.jpg",
+   "prompt": "Two smartphones on a dark table connected by a thin glowing green thread of light, blank screens. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/mu_switch.jpg",
+   "prompt": "Close-up of a finger flipping a physical toggle switch to off on a dark panel, green indicator light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/an_robot.jpg",
+   "prompt": "Small child hands assembling a little educational robot on a table, close-up, colourful wires. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/an_hall.jpg",
+   "prompt": "A school hall with rows of laptops on tables glowing with green light, empty, evening. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/an_wheel.jpg",
+   "prompt": "A small wheeled educational robot crossing a wooden desk, a laptop blurred behind. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
