@@ -1,0 +1,19 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2026-12-21/bac_desk.jpg",
+   "prompt": "a student study desk at home in the evening, an open laptop with a blank glowing screen, stacked school notebooks, a pen and a cup of tea, warm lamp light, seen from the side, no people. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/bac_desk2.jpg",
+   "prompt": "close-up of hands typing on a laptop keyboard on a wooden desk beside school textbooks and a highlighter, soft daylight from a window, shallow depth of field, no face. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-21/bac_backpack.jpg",
+   "prompt": "a school backpack and a closed laptop resting on a wooden desk near a window, morning light, calm study room, no people. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
