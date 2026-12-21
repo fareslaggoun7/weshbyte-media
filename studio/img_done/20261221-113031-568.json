@@ -1,0 +1,21 @@
+{
+ "request": "20261221-113031-568.json",
+ "finished": "2026-12-21T11:31:11Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-21/bac_desk.jpg",
+   "ok": true,
+   "bytes": 415358
+  },
+  {
+   "out": "media/gen/2026-12-21/bac_desk2.jpg",
+   "ok": true,
+   "bytes": 426851
+  },
+  {
+   "out": "media/gen/2026-12-21/bac_backpack.jpg",
+   "ok": true,
+   "bytes": 242192
+  }
+ ]
+}
