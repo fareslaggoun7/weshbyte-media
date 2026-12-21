@@ -445,3 +445,25 @@ Engagements = reactions + comments + shares + saves + clicks. One Facebook post 
 17-18 Dec: CAARy and Djezzy-NESDA news cards, Mobilis 5G and weekly carousels, and 4 Stories all reached 0.
 
 Week so far: FB Reels reach 193-232 whatever the hour; IG Reels do best at 19:00-20:30 Algeria (96-114 for 4 of 5); daytime IG Reels weak. Pictures, carousels and Stories 0-1. Most Reels hold 3-7 s. Followers 20 Dec: FB 21, IG 0.
+
+## Read 21 Dec 2026 (morning planner; numbers at least 24 h old)
+
+| Date | Algeria time | Post | FB reach | IG reach | Note |
+|---|---|---|---|---|---|
+| 2026-12-18 | 10:00 | Djezzy-NESDA news card | 0 | 0 | |
+| 2026-12-18 | 11:30 | Drone licence Reel | 233 | 16 | |
+| 2026-12-18 | 14:31 | Weekly carousel | 0 | 0 | |
+| 2026-12-18 | 18:03 | Photoshop AI Reel | 210 | 11 | |
+| 2026-12-18 | 20:31 | eFootball Reel | 196 | 96 | 103 IG views |
+| 2026-12-19 | 10:30 | Digital-portal news card | 0 | 0 | |
+| 2026-12-19 | 15:01 | ARPCE fines Reel | 208 | 108 | 154 IG views, 8.6 s average watch, 1 save |
+| 2026-12-19 | 18:02 | Cash-decree carousel (evening test) | 0 | 0 | evening slot didn't help |
+| 2026-12-19 | 19:02 | CapCut Reel | 19 | 15 | 8.8 s watch, very low reach |
+| 2026-12-19 | 20:31 | Kaspersky Reel | 198 | 3 | 2.6 s IG watch |
+
+Stories 18-19 Dec: 0. IG: a strong Algerian hook seems to matter more than the hour (low confidence, 1-2 Reels per slot).
+
+### News card vs news Reel (same story, from 21 Dec)
+| Date | Story | Card (Algeria time) | Card FB / IG | Reel (Algeria time) | Reel FB / IG |
+|---|---|---|---|---|---|
+| 2026-12-21 | SIDJILCOM beneficial-owner filing | 10:30 | pending | 19:00 | pending |
