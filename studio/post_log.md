@@ -47,3 +47,4 @@
 | 2026-12-21 | Reel 12 s (Cloudflare pictures) | Meta Muse Interests on by default; how to turn it off | 22:00 | Muse blog 18 Dec; The Decoder 20 Dec | 6b28a998e5e3a1422b4b4193 / 6b28a999544619e1605d304b | scheduled (owner yes, Dec 21) |
 | 2026-12-21 | Reel 12 s (Cloudflare pictures) | 300 kids from 17 wilayas at Annaba's first national programming contest | 22:30 | El Mawkie 20 Dec | 6b28a99969ca630ae27174ab / 6b28a999e5e3a1422b4b4196 | scheduled (owner yes, Dec 21) |
 | 2026-12-21 | Story | Poll: kids gaming or coding | 23:15 | - | 6b28a99af2c012c1b7a2a7a8 / 6b28a99a0a2e7b2b42bb504d | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Scoop card (Cloudflare picture) | BEM/BAC 2027 free-candidate registration 4 Jan to 2 Feb on Dzair Digital Services, no paper file | published 14:31 FB, 14:34 IG | Ministry of National Education via Echorouk and El Khabar, 21 Dec | 6b290e2def20f70279aa055b / 6b290e275697d6cc9211f8f1 | published (owner yes, Dec 21) |
