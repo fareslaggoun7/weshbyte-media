@@ -39,11 +39,11 @@
 | 2026-12-20 | Story | Poll: kids' phone time in the break | 22:00 | - | 6b2757decdca2b4c2a5bd85f / 6b2757dec7a6e541bd0ccf3c | scheduled (owner yes, Dec 20) |
 | 2026-12-20 | Reel 13 s (Cloudflare pictures) | EA to join PIF's Savvy Entertainment | 22:30 | PIF press release 16 Dec | 6b2757de425e7504c47d97d8 / 6b2757df8853afb10b08212f | scheduled (owner yes, Dec 20) |
 | 2026-12-20 | News card (Cloudflare picture) | Scoop: Algeria Venture x ASEC agreement | - | Algérie Patriotique 20 Dec; Algérie Eco (APS) 20 Dec | none (picture uploaded only, no draft made) | dropped (owner, Dec 21); story carried by the 21 Dec Reel |
-| 2026-12-21 | News card (Cloudflare picture) | SIDJILCOM beneficial-owner filing online, due 31 Dec | 12:30 | TSA 20 Dec; decree 26-163, JO 32 | 6b28a995544619e1605d2eec / 6b28a99569ca630ae271741f | draft |
-| 2026-12-21 | Carousel 5 slides (Cloudflare pictures) | 3 free sites for kids to learn coding (Scratch, Code.org, Khan Academy) | 14:30 | official sites | 6b28a996f2c012c1b7a2a754 / 6b28a9961ade8fa540e5015c | draft |
-| 2026-12-21 | Reel 12 s (Cloudflare pictures) | Algeria Venture x ASEC agreement for startups | 16:00 (test slot) | Algérie Eco (APS) 20 Dec; Algérie Patriotique 20 Dec | 6b28a9960a2e7b2b42bb5046 / 6b28a9971ade8fa540e5015e | draft |
-| 2026-12-21 | Story | Teaser: Meta Muse Interests Reel | 19:00 | - | 6b28a997f2c012c1b7a2a771 / 6b28a997f2c012c1b7a2a773 | draft |
-| 2026-12-21 | News Reel 12 s (Cloudflare pictures) | SIDJILCOM: 31 Dec deadline (same story as the news card) | 21:00 | TSA 20 Dec | 6b28a99869ca630ae27174a9 / 6b28a9981ade8fa540e50160 | draft |
-| 2026-12-21 | Reel 12 s (Cloudflare pictures) | Meta Muse Interests on by default; how to turn it off | 22:00 | Muse blog 18 Dec; The Decoder 20 Dec | 6b28a998e5e3a1422b4b4193 / 6b28a999544619e1605d304b | draft |
-| 2026-12-21 | Reel 12 s (Cloudflare pictures) | 300 kids from 17 wilayas at Annaba's first national programming contest | 22:30 | El Mawkie 20 Dec | 6b28a99969ca630ae27174ab / 6b28a999e5e3a1422b4b4196 | draft |
-| 2026-12-21 | Story | Poll: kids gaming or coding | 23:15 | - | 6b28a99af2c012c1b7a2a7a8 / 6b28a99a0a2e7b2b42bb504d | draft |
+| 2026-12-21 | News card (Cloudflare picture) | SIDJILCOM beneficial-owner filing online, due 31 Dec | 12:30 | TSA 20 Dec; decree 26-163, JO 32 | 6b28a995544619e1605d2eec / 6b28a99569ca630ae271741f | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Carousel 5 slides (Cloudflare pictures) | 3 free sites for kids to learn coding (Scratch, Code.org, Khan Academy) | 14:30 | official sites | 6b28a996f2c012c1b7a2a754 / 6b28a9961ade8fa540e5015c | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Reel 12 s (Cloudflare pictures) | Algeria Venture x ASEC agreement for startups | 16:00 (test slot) | Algérie Eco (APS) 20 Dec; Algérie Patriotique 20 Dec | 6b28a9960a2e7b2b42bb5046 / 6b28a9971ade8fa540e5015e | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Story | Teaser: Meta Muse Interests Reel | 19:00 | - | 6b28a997f2c012c1b7a2a771 / 6b28a997f2c012c1b7a2a773 | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | News Reel 12 s (Cloudflare pictures) | SIDJILCOM: 31 Dec deadline (same story as the news card) | 21:00 | TSA 20 Dec | 6b28a99869ca630ae27174a9 / 6b28a9981ade8fa540e50160 | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Reel 12 s (Cloudflare pictures) | Meta Muse Interests on by default; how to turn it off | 22:00 | Muse blog 18 Dec; The Decoder 20 Dec | 6b28a998e5e3a1422b4b4193 / 6b28a999544619e1605d304b | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Reel 12 s (Cloudflare pictures) | 300 kids from 17 wilayas at Annaba's first national programming contest | 22:30 | El Mawkie 20 Dec | 6b28a99969ca630ae27174ab / 6b28a999e5e3a1422b4b4196 | scheduled (owner yes, Dec 21) |
+| 2026-12-21 | Story | Poll: kids gaming or coding | 23:15 | - | 6b28a99af2c012c1b7a2a7a8 / 6b28a99a0a2e7b2b42bb504d | scheduled (owner yes, Dec 21) |
