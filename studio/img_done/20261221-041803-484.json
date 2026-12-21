@@ -1,0 +1,91 @@
+{
+ "request": "20261221-041803-484.json",
+ "finished": "2026-12-21T04:19:01Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-21/sj_laptop.jpg",
+   "ok": true,
+   "bytes": 320088
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_window.jpg",
+   "ok": true,
+   "bytes": 442091
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_hourglass.jpg",
+   "ok": true,
+   "bytes": 204449
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_upload.jpg",
+   "ok": true,
+   "bytes": 245282
+  },
+  {
+   "out": "media/gen/2026-12-21/sj_door.jpg",
+   "ok": true,
+   "bytes": 434395
+  },
+  {
+   "out": "media/gen/2026-12-21/cd_blocks.jpg",
+   "ok": true,
+   "bytes": 390795
+  },
+  {
+   "out": "media/gen/2026-12-21/cd_robot.jpg",
+   "ok": true,
+   "bytes": 442728
+  },
+  {
+   "out": "media/gen/2026-12-21/cd_tablet.jpg",
+   "ok": true,
+   "bytes": 425677
+  },
+  {
+   "out": "media/gen/2026-12-21/av_cowork.jpg",
+   "ok": true,
+   "bytes": 247712
+  },
+  {
+   "out": "media/gen/2026-12-21/av_rocket.jpg",
+   "ok": true,
+   "bytes": 370233
+  },
+  {
+   "out": "media/gen/2026-12-21/av_hall.jpg",
+   "ok": true,
+   "bytes": 457726
+  },
+  {
+   "out": "media/gen/2026-12-21/mu_bed.jpg",
+   "ok": true,
+   "bytes": 346115
+  },
+  {
+   "out": "media/gen/2026-12-21/mu_link.jpg",
+   "ok": true,
+   "bytes": 289301
+  },
+  {
+   "out": "media/gen/2026-12-21/mu_switch.jpg",
+   "ok": true,
+   "bytes": 192820
+  },
+  {
+   "out": "media/gen/2026-12-21/an_robot.jpg",
+   "ok": true,
+   "bytes": 488145
+  },
+  {
+   "out": "media/gen/2026-12-21/an_hall.jpg",
+   "ok": true,
+   "bytes": 401464
+  },
+  {
+   "out": "media/gen/2026-12-21/an_wheel.jpg",
+   "ok": true,
+   "bytes": 343116
+  }
+ ]
+}
