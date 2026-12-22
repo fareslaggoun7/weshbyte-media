@@ -1,0 +1,16 @@
+{
+ "request": "20261222-132821-478.json",
+ "finished": "2026-12-22T13:28:57Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-22/ios_shield.jpg",
+   "ok": true,
+   "bytes": 356495
+  },
+  {
+   "out": "media/gen/2026-12-22/ios_update.jpg",
+   "ok": true,
+   "bytes": 192691
+  }
+ ]
+}
