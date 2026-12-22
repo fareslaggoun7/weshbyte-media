@@ -1,0 +1,26 @@
+{
+ "request": "20261222-042007-660.json",
+ "finished": "2026-12-22T04:20:33Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-22/oo_router2.jpg",
+   "ok": true,
+   "bytes": 431803
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_card2.jpg",
+   "ok": true,
+   "bytes": 526302
+  },
+  {
+   "out": "media/gen/2026-12-22/ai_toggle2.jpg",
+   "ok": true,
+   "bytes": 194708
+  },
+  {
+   "out": "media/gen/2026-12-22/yt_hand.jpg",
+   "ok": true,
+   "bytes": 369768
+  }
+ ]
+}
