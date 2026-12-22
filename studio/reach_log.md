@@ -482,3 +482,4 @@ Reels still the only posts that reach anyone. A daytime IG Reel (Unreal, 13:00) 
 | Date | Story | Card (Algeria time) | Card FB / IG | Reel (Algeria time) | Reel FB / IG |
 |---|---|---|---|---|---|
 | 2026-12-21 | SIDJILCOM beneficial-owner filing | 10:30 | pending | 19:00 | pending |
+| 2026-12-22 | Ooredoo Pro Connect Plus | 10:30 | pending | 19:00 | pending |
