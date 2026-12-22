@@ -463,6 +463,21 @@ Week so far: FB Reels reach 193-232 whatever the hour; IG Reels do best at 19:00
 
 Stories 18-19 Dec: 0. IG: a strong Algerian hook seems to matter more than the hour (low confidence, 1-2 Reels per slot).
 
+## Read 22 Dec 2026 (morning planner; numbers at least 24 h old)
+
+| Date | Algeria time | Post | FB reach | IG reach | Note |
+|---|---|---|---|---|---|
+| 2026-12-20 | 10:30 | WAICO news card | 0 | 0 | |
+| 2026-12-20 | 12:30 | Family Link carousel | 0 | 0 | |
+| 2026-12-20 | 13:01 | Unreal 5.9 Reel | 193 | 98 | 111 IG views, 1 save, 1.6 s IG watch |
+| 2026-12-20 | 16:31 | Story | 0 | 0 | |
+| 2026-12-20 | 19:02 | Family Link Reel | 105 | 92 | 99 IG views, 1 save, 3.5 s watch |
+| 2026-12-20 | 20:01 | Poll Story | 0 | 0 | |
+| 2026-12-20 | 20:31 | EA/Savvy Reel | 197 | 31 | 1.8 s IG watch |
+| 2026-12-19 | 15:01 | ARPCE Reel (updated) | 211 | 108 | 154 IG views, 8.6 s watch |
+
+Reels still the only posts that reach anyone. A daytime IG Reel (Unreal, 13:00) matched the evening ones; FB 19:00 Reels were weaker on 19-20 Dec. Test today: 08:30 Algeria morning Reel. Card vs Reel for SIDJILCOM still under 24 h.
+
 ### News card vs news Reel (same story, from 21 Dec)
 | Date | Story | Card (Algeria time) | Card FB / IG | Reel (Algeria time) | Reel FB / IG |
 |---|---|---|---|---|---|
