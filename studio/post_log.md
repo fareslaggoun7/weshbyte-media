@@ -56,3 +56,4 @@
 | 2026-12-22 | Story | Teaser: AI Darja series tonight | 20:30 | - | 6b29fbfc63db521ce120c48a / 6b29fbfc63db521ce120c49e | scheduled (owner yes, Dec 22) |
 | 2026-12-22 | News Reel 12 s (Cloudflare pictures) | Ooredoo Pro Connect Plus (same story as the card) | 21:00 | Ooredoo Algérie 20 Dec | 6b29fbfbb3fbd43a63b229e1 / 6b29fbfcb3b57be55d1a5096 | scheduled (owner yes, Dec 22) |
 | 2026-12-22 | Reel 13 s (Cloudflare pictures) | AI Darja mini-series on TikTok + AI label how-to | 22:30 | Endless Social Radar 21 Dec; TikTok Help Center | 6b29fbfd8ce2727aa11e015d / 6b29fbfd8ce2727aa11e015f | scheduled (owner yes, Dec 22) |
+| 2026-12-22 | Reel 12 s (Cloudflare pictures) | Claude Opus 5.6 and Sonnet 5.6: Sonnet 5.6 free default, 3D Builds, same API prices | 22:00 | Anthropic announcement 21 Dec | 6b2a2e128ce2727aa130b38c / 6b2a2e1bb3fbd43a63c514dc | scheduled (owner yes, Dec 22) |
