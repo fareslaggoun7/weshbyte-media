@@ -1,0 +1,101 @@
+{
+ "request": "20261222-041826-500.json",
+ "finished": "2026-12-22T04:19:34Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-22/yt_cafe.jpg",
+   "ok": true,
+   "bytes": 493152
+  },
+  {
+   "out": "media/gen/2026-12-22/yt_toggle.jpg",
+   "ok": true,
+   "bytes": 72471
+  },
+  {
+   "out": "media/gen/2026-12-22/yt_headphones.jpg",
+   "ok": true,
+   "bytes": 392134
+  },
+  {
+   "out": "media/gen/2026-12-22/oo_router.jpg",
+   "ok": true,
+   "bytes": 516034
+  },
+  {
+   "out": "media/gen/2026-12-22/oo_servers.jpg",
+   "ok": true,
+   "bytes": 394301
+  },
+  {
+   "out": "media/gen/2026-12-22/oo_padlock.jpg",
+   "ok": true,
+   "bytes": 127291
+  },
+  {
+   "out": "media/gen/2026-12-22/oo_shop.jpg",
+   "ok": true,
+   "bytes": 428300
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_dunes.jpg",
+   "ok": true,
+   "bytes": 326713
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_fibre.jpg",
+   "ok": true,
+   "bytes": 492562
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_mast.jpg",
+   "ok": true,
+   "bytes": 315070
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_drone.jpg",
+   "ok": true,
+   "bytes": 401959
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_terminal.jpg",
+   "ok": true,
+   "bytes": 465841
+  },
+  {
+   "out": "media/gen/2026-12-22/cr_gavel.jpg",
+   "ok": true,
+   "bytes": 368821
+  },
+  {
+   "out": "media/gen/2026-12-22/rz_mast.jpg",
+   "ok": true,
+   "bytes": 342636
+  },
+  {
+   "out": "media/gen/2026-12-22/rz_village.jpg",
+   "ok": true,
+   "bytes": 377144
+  },
+  {
+   "out": "media/gen/2026-12-22/rz_lines.jpg",
+   "ok": true,
+   "bytes": 304303
+  },
+  {
+   "out": "media/gen/2026-12-22/ai_room.jpg",
+   "ok": true,
+   "bytes": 452561
+  },
+  {
+   "out": "media/gen/2026-12-22/ai_phone.jpg",
+   "ok": true,
+   "bytes": 222881
+  },
+  {
+   "out": "media/gen/2026-12-22/ai_toggle.jpg",
+   "ok": true,
+   "bytes": 262131
+  }
+ ]
+}
