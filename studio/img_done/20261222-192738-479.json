@@ -1,0 +1,16 @@
+{
+ "request": "20261222-192738-479.json",
+ "finished": "2026-12-22T19:28:08Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-22/cb_phones.jpg",
+   "ok": true,
+   "bytes": 219705
+  },
+  {
+   "out": "media/gen/2026-12-22/cb_tower.jpg",
+   "ok": true,
+   "bytes": 403848
+  }
+ ]
+}
