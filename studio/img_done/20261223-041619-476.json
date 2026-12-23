@@ -1,0 +1,96 @@
+{
+ "request": "20261223-041619-476.json",
+ "finished": "2026-12-23T04:17:56Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-23/al_bedside.jpg",
+   "ok": true,
+   "bytes": 343599
+  },
+  {
+   "out": "media/gen/2026-12-23/al_storm.jpg",
+   "ok": true,
+   "bytes": 431978
+  },
+  {
+   "out": "media/gen/2026-12-23/al_hand.jpg",
+   "ok": true,
+   "bytes": 227854
+  },
+  {
+   "out": "media/gen/2026-12-23/cv_tower.jpg",
+   "ok": true,
+   "bytes": 446255
+  },
+  {
+   "out": "media/gen/2026-12-23/cv_mountain.jpg",
+   "ok": true,
+   "bytes": 535287
+  },
+  {
+   "out": "media/gen/2026-12-23/cv_build.jpg",
+   "ok": true,
+   "bytes": 372145
+  },
+  {
+   "out": "media/gen/2026-12-23/cv_5g.jpg",
+   "ok": true,
+   "bytes": 258567
+  },
+  {
+   "out": "media/gen/2026-12-23/ft_fibre.jpg",
+   "ok": true,
+   "bytes": 181300
+  },
+  {
+   "out": "media/gen/2026-12-23/ft_cable.jpg",
+   "ok": true,
+   "bytes": 536886
+  },
+  {
+   "out": "media/gen/2026-12-23/ft_dish.jpg",
+   "ok": true,
+   "bytes": 383014
+  },
+  {
+   "out": "media/gen/2026-12-23/gt_city.jpg",
+   "ok": true,
+   "bytes": 565881
+  },
+  {
+   "out": "media/gen/2026-12-23/gt_car.jpg",
+   "ok": true,
+   "bytes": 504053
+  },
+  {
+   "out": "media/gen/2026-12-23/gt_controller.jpg",
+   "ok": true,
+   "bytes": 324485
+  },
+  {
+   "out": "media/gen/2026-12-23/gt_neon.jpg",
+   "ok": true,
+   "bytes": 237756
+  },
+  {
+   "out": "media/gen/2026-12-23/gt_glow.jpg",
+   "ok": true,
+   "bytes": 94773
+  },
+  {
+   "out": "media/gen/2026-12-23/or_sea.jpg",
+   "ok": true,
+   "bytes": 373857
+  },
+  {
+   "out": "media/gen/2026-12-23/or_speed.jpg",
+   "ok": true,
+   "bytes": 180131
+  },
+  {
+   "out": "media/gen/2026-12-23/or_trail.jpg",
+   "ok": true,
+   "bytes": 441154
+  }
+ ]
+}
