@@ -1,0 +1,26 @@
+{
+ "request": "20261223-041814-652.json",
+ "finished": "2026-12-23T04:18:44Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-23/gt_car2.jpg",
+   "ok": true,
+   "bytes": 225874
+  },
+  {
+   "out": "media/gen/2026-12-23/gt_city2.jpg",
+   "ok": true,
+   "bytes": 249625
+  },
+  {
+   "out": "media/gen/2026-12-23/or_sea2.jpg",
+   "ok": true,
+   "bytes": 299489
+  },
+  {
+   "out": "media/gen/2026-12-23/or_speed2.jpg",
+   "ok": true,
+   "bytes": 238569
+  }
+ ]
+}
