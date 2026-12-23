@@ -478,8 +478,24 @@ Stories 18-19 Dec: 0. IG: a strong Algerian hook seems to matter more than the h
 
 Reels still the only posts that reach anyone. A daytime IG Reel (Unreal, 13:00) matched the evening ones; FB 19:00 Reels were weaker on 19-20 Dec. Test today: 08:30 Algeria morning Reel. Card vs Reel for SIDJILCOM still under 24 h.
 
+## Read 23 Dec 2026 (morning planner; numbers at least 24 h old)
+
+| Date | Algeria time | Post | FB reach | IG reach | Note |
+|---|---|---|---|---|---|
+| 2026-12-21 | 10:30 | SIDJILCOM news card | 3 | 0 | |
+| 2026-12-21 | 12:30 | Coding-sites carousel | 1 | 0 | |
+| 2026-12-21 | 12:31 | BEM/BAC scoop card | 1 | 0 | |
+| 2026-12-21 | 14:02 | Algeria Venture Reel | 63 | 3 | 2.5 s IG watch |
+| 2026-12-21 | 19:04 | SIDJILCOM news Reel | 182 | 2 | |
+| 2026-12-21 | 20:03 | Muse Reel | 210 | 12 | 16 IG views, 4.6 s watch |
+| 2026-12-21 | 20:31 | Annaba coding-contest Reel | 206 | 14 | 1 IG like |
+| 2026-12-21 | 17:03, 21:15 | 2 Stories | 0 | 0 | |
+
+FB evening Reels 180-210; 14:00 Reel only 63. IG Reel reach fell to 2-14 on 21 Dec at every hour (was 90-108); watch 22 Dec. 08:30 YouTube Reel (22 Dec) FB 122 / IG 12 so far, under 24 h.
+
 ### News card vs news Reel (same story, from 21 Dec)
 | Date | Story | Card (Algeria time) | Card FB / IG | Reel (Algeria time) | Reel FB / IG |
 |---|---|---|---|---|---|
-| 2026-12-21 | SIDJILCOM beneficial-owner filing | 10:30 | pending | 19:00 | pending |
+| 2026-12-21 | SIDJILCOM beneficial-owner filing | 10:30 | 3 / 0 | 19:00 | 182 / 2 |
 | 2026-12-22 | Ooredoo Pro Connect Plus | 10:30 | pending | 19:00 | pending |
+| 2026-12-23 | 3,000 new coverage areas | 10:30 | pending | 19:00 | pending |
