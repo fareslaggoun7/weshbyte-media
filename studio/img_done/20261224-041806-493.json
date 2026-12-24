@@ -1,0 +1,106 @@
+{
+ "request": "20261224-041806-493.json",
+ "finished": "2026-12-24T04:26:55Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-24/tk_sofa.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/tk_stadium.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/tk_controller.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/tk_rooftop.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/tk_headphones.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/sj_calendar.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/sj_laptop.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/sj_corridor.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/ai_servers.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/ai_hall.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/ai_door.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/ai_cafe.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/ai_glow.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/bw_cable.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/bw_fibre.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/bw_living.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/gl_bike.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/gl_dark.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/gl_kitchen.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/pl_bubbles.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  }
+ ]
+}
