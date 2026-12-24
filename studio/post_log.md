@@ -75,3 +75,4 @@
 | 2026-12-24 | News Reel 12 s (reused Cloudflare pictures) | Sovereign AI (same story as the card) | 21:00 | Sahm Media 22 Dec; Awras 23 Dec | 6b2ca1a72880381f1933ed70 / 6b2ca1a7fbf01ead73ed98c3 | scheduled (owner yes, Dec 24) |
 | 2026-12-24 | Reel 12 s (reused Cloudflare pictures) | GPT-Live-1.2: ChatGPT live video and screen sharing | 22:00 | OpenAI 18 Dec | 6b2ca1a7f4651c6202d4aa9a / 6b2ca1a82880381f1933ed72 | scheduled (owner yes, Dec 24) |
 | 2026-12-24 | Story | Poll: Algerian AI or ChatGPT? | 23:00 | - | 6b2ca1a8a67e7d5caa6e35b6 / 6b2ca1a8fbf01ead73ed98c4 | scheduled (owner yes, Dec 24) |
+| 2026-12-24 | Scoop card (new Cloudflare picture) | ChatGPT and Codex sound generation (paid plans, web and desktop) | 12:29 | OpenAI help article; Neowin 24 Dec | 6b2ce5f42880381f1949116c / 6b2ce5ef19ced2050aa60de6 | published (owner yes, Dec 24) |
