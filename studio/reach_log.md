@@ -497,5 +497,24 @@ FB evening Reels 180-210; 14:00 Reel only 63. IG Reel reach fell to 2-14 on 21 D
 | Date | Story | Card (Algeria time) | Card FB / IG | Reel (Algeria time) | Reel FB / IG |
 |---|---|---|---|---|---|
 | 2026-12-21 | SIDJILCOM beneficial-owner filing | 10:30 | 3 / 0 | 19:00 | 182 / 2 |
-| 2026-12-22 | Ooredoo Pro Connect Plus | 10:30 | pending | 19:00 | pending |
+| 2026-12-22 | Ooredoo Pro Connect Plus | 10:30 | 0 / 0 | 19:00 | 40 / 0 (FB 15 h old) |
 | 2026-12-23 | 3,000 new coverage areas | 10:30 | pending | 19:00 | pending |
+| 2026-12-24 | Sovereign AI opens early 2027 | 10:30 | pending | 19:00 | pending |
+
+## Read 24 Dec 2026 (morning planner; FB updated 23 Dec 12:55 Doha, IG 23 Dec 22:39 Doha)
+
+| Date | Algeria time | Post | FB reach | IG reach | Note |
+|---|---|---|---|---|---|
+| 2026-12-22 | 08:30 | YouTube data Reel (morning test) | 200 | 16 | 19 IG views |
+| 2026-12-22 | 10:30 | Ooredoo news card | 0 | 0 | |
+| 2026-12-22 | 12:30 | 2026 recap carousel | 0 | 0 | |
+| 2026-12-22 | 13:00 | Relizane 4G Reel | 195 | 3 | FB at 22 h |
+| 2026-12-22 | 14:29 | iOS 27.3.1 scoop card | 1 | 0 | |
+| 2026-12-22 | 15:31, 18:31 | 2 Stories | 0 | 0 | |
+| 2026-12-22 | 19:03 | Ooredoo news Reel | 40 | 0 | FB 15 h old |
+| 2026-12-22 | 20:02 | Opus 5.6 Reel | 36 | 39 | 48 IG views, 3.8 s watch; FB 15 h old |
+| 2026-12-22 | 20:28 | Cell broadcast scoop card | 1 | 0 | |
+| 2026-12-22 | 20:31 | AI Darja series Reel | 0 | 1 | FB 15 h old |
+| 2026-12-21 | updated | SIDJILCOM / Muse / Annaba / Algeria Venture Reels | 192 / 212 / 207 / 68 | 2 / 12 / 14 / 3 | |
+
+08:30 Algeria morning Reel matched evening Reels on FB (200). IG Algerian Reels 0-16; global AI hook (Opus 5.6) 39 on IG (one Reel, low confidence). Pictures, carousels, scoop cards, Stories 0-1. Test today: 07:30 Algeria morning carousel.

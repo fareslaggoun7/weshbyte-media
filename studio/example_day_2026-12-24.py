@@ -1,10 +1,10 @@
-import sys; sys.path.insert(0,''+REPO+'studio/engine')
 REPO='/home/claude/weshbyte-media/'
+import sys; sys.path.insert(0,REPO+'studio/engine')
 from wbrender import INK, GREEN, WHITE
 from wbreel2 import *
 from wbphoto import *
 from wbstory import story
-R=''+REPO+''
+R=REPO
 P=R+'media/2026-12-24/'; G_=R+'media/gen/'
 def g(p): return G_+p+'.jpg'
 G=GREEN; I=INK
