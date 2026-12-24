@@ -48,7 +48,9 @@ export default {
     if (!prompt) return new Response("no prompt", { status: 400 });
     const input = { prompt, steps: Math.min(8, Math.max(1, parseInt(b.steps || 4, 10) || 4)) };
     if (Number.isInteger(b.seed)) input.seed = b.seed;
-    const out = await env.AI.run(MODEL, input);
+    let out;
+    try { out = await env.AI.run(MODEL, input); }
+    catch (e) { return new Response("ai error: " + String(e && e.message || e).slice(0, 300), { status: 429 }); }
     if (!out || !out.image) return new Response("no image", { status: 502 });
     return new Response(b64ToBytes(out.image), { headers: { "content-type": "image/jpeg" } });
   },

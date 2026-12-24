@@ -65,6 +65,8 @@ def main():
                     break
                 except urllib.error.HTTPError as e:
                     res["error"] = "HTTP %s %s" % (e.code, e.read()[:200].decode("utf-8", "replace"))
+                    if e.code == 500 and "1101" in res["error"]:
+                        res["error"] += " (the Worker threw; usually Workers AI code 4006, the daily free allowance of 10,000 neurons is used up)"
                 except Exception as e:
                     res["error"] = str(e)[:200]
                 time.sleep(4 * (attempt + 1))
