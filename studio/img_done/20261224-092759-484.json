@@ -1,0 +1,16 @@
+{
+ "request": "20261224-092759-484.json",
+ "finished": "2026-12-24T09:28:36Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-24/snd_studio.jpg",
+   "ok": true,
+   "bytes": 335427
+  },
+  {
+   "out": "media/gen/2026-12-24/snd_mic.jpg",
+   "ok": true,
+   "bytes": 525715
+  }
+ ]
+}
