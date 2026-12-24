@@ -1,0 +1,21 @@
+{
+ "request": "20261224-042719-1112.json",
+ "finished": "2026-12-24T04:28:59Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-24/tk_stadium.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/ai_servers.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  },
+  {
+   "out": "media/gen/2026-12-24/bw_cable.jpg",
+   "ok": false,
+   "error": "HTTP 500 error code: 1101\n"
+  }
+ ]
+}
