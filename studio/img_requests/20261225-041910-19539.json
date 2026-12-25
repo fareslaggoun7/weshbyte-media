@@ -1,0 +1,14 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2026-12-25/as_car2.jpg",
+   "prompt": "Side silhouette of a small research car with a sensor dome on its roof parked on an empty road at dusk, backlit by an orange sky, the car is a dark silhouette with no visible details, no logos, no letters, no number plate. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-25/hp_lab2.jpg",
+   "prompt": "Close-up of hands on a laptop keyboard in a dark lab, only the keyboard and fingers visible, blue server lights blurred in the background, no screen visible, no faces. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
