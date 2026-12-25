@@ -1,0 +1,71 @@
+{
+ "request": "20261225-041732-19392.json",
+ "finished": "2026-12-25T04:18:38Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-25/st_desk.jpg",
+   "ok": true,
+   "bytes": 260933
+  },
+  {
+   "out": "media/gen/2026-12-25/st_room.jpg",
+   "ok": true,
+   "bytes": 465526
+  },
+  {
+   "out": "media/gen/2026-12-25/hp_gpu.jpg",
+   "ok": true,
+   "bytes": 397603
+  },
+  {
+   "out": "media/gen/2026-12-25/hp_lab.jpg",
+   "ok": true,
+   "bytes": 450528
+  },
+  {
+   "out": "media/gen/2026-12-25/cr_circuit.jpg",
+   "ok": true,
+   "bytes": 368733
+  },
+  {
+   "out": "media/gen/2026-12-25/cr_hall.jpg",
+   "ok": true,
+   "bytes": 573769
+  },
+  {
+   "out": "media/gen/2026-12-25/cr_chips.jpg",
+   "ok": true,
+   "bytes": 414985
+  },
+  {
+   "out": "media/gen/2026-12-25/as_car.jpg",
+   "ok": true,
+   "bytes": 426673
+  },
+  {
+   "out": "media/gen/2026-12-25/as_drone.jpg",
+   "ok": true,
+   "bytes": 353211
+  },
+  {
+   "out": "media/gen/2026-12-25/as_scan.jpg",
+   "ok": true,
+   "bytes": 196143
+  },
+  {
+   "out": "media/gen/2026-12-25/sd_phone.jpg",
+   "ok": true,
+   "bytes": 461338
+  },
+  {
+   "out": "media/gen/2026-12-25/sd_window.jpg",
+   "ok": true,
+   "bytes": 352343
+  },
+  {
+   "out": "media/gen/2026-12-25/sd_rooftop.jpg",
+   "ok": true,
+   "bytes": 318349
+  }
+ ]
+}
