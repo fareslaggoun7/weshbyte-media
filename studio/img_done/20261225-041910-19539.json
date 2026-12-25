@@ -1,0 +1,16 @@
+{
+ "request": "20261225-041910-19539.json",
+ "finished": "2026-12-25T04:19:44Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-25/as_car2.jpg",
+   "ok": true,
+   "bytes": 246409
+  },
+  {
+   "out": "media/gen/2026-12-25/hp_lab2.jpg",
+   "ok": true,
+   "bytes": 456972
+  }
+ ]
+}
