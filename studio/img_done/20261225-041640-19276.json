@@ -1,0 +1,11 @@
+{
+ "request": "20261225-041640-19276.json",
+ "finished": "2026-12-25T04:17:12Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-25/hp_racks.jpg",
+   "ok": true,
+   "bytes": 482662
+  }
+ ]
+}
