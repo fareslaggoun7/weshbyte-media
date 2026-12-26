@@ -1,0 +1,56 @@
+{
+ "request": "20261226-042138-27700.json",
+ "finished": "2026-12-26T04:22:11Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-26/dz_term.jpg",
+   "ok": true,
+   "bytes": 373727
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_tap2.jpg",
+   "ok": true,
+   "bytes": 307683
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_shop2.jpg",
+   "ok": true,
+   "bytes": 456408
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_box2.jpg",
+   "ok": true,
+   "bytes": 473240
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_phone.jpg",
+   "ok": true,
+   "bytes": 310460
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_atm2.jpg",
+   "ok": true,
+   "bytes": 424558
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_hands.jpg",
+   "ok": true,
+   "bytes": 370217
+  },
+  {
+   "out": "media/gen/2026-12-26/dt_list2.jpg",
+   "ok": true,
+   "bytes": 143091
+  },
+  {
+   "out": "media/gen/2026-12-26/pb_fire2.jpg",
+   "ok": true,
+   "bytes": 424656
+  },
+  {
+   "out": "media/gen/2026-12-26/dt_wifi2.jpg",
+   "ok": true,
+   "bytes": 354188
+  }
+ ]
+}
