@@ -534,3 +534,20 @@ FB evening Reels 180-210; 14:00 Reel only 63. IG Reel reach fell to 2-14 on 21 D
 | 2026-12-22 | updated | Ooredoo / Opus 5.6 / AI Darja Reels | 42 / 38 / 1 | 0 / 39 / 1 | |
 
 FB Reels ~200 at any hour; Oran Reel (network speed + "share your number") 1,384, one post. IG: global gaming/AI hooks best (GTA VI 83). Cards, carousels, Stories 0-1. Test today: second network Reel at 21:30 Algeria.
+
+## Read 26 Dec 2026 (morning planner; FB morning posts ~24 h old, evening ~12 h; IG read 25 Dec 22:48 Doha)
+
+| Date | Algeria time | Post | FB reach | IG reach | Note |
+|---|---|---|---|---|---|
+| 2026-12-24 | 07:30 | TikTok year carousel | 0 | 0 | |
+| 2026-12-24 | 08:30 | SIDJILCOM correction Reel | 225 | 0 | 1 IG view |
+| 2026-12-24 | 10:29 | ChatGPT sound scoop card | 0 | 0 | |
+| 2026-12-24 | 10:30 | Sovereign AI news card | 2 | 0 | |
+| 2026-12-24 | 13:00 | Bandwidth Reel | 204 | 13 | 1 comment (page replied 25 Dec) |
+| 2026-12-24 | 16:30, 21:00 | 2 Stories | 0 | 0 | 2 IG views |
+| 2026-12-24 | 19:00 | Sovereign AI news Reel | 194 | 3 | 1 reaction |
+| 2026-12-24 | 20:00 | GPT-Live-1.2 Reel | 195 | 2 | |
+| 2026-12-25 | 08:30 | Steam sale Reel | <24 h | 21 | |
+
+Card vs Reel, sovereign AI (24 Dec): card 2 FB / 0 IG, Reel 194 FB / 3 IG. HPC-IA (25 Dec) still under 24 h.
+IG sound test planned for 26 Dec could not run: Buffer search_instagram_audio refuses because the IG channel is not connected through Facebook Login. All 26 Dec IG Reels go out without a sound, as before.
