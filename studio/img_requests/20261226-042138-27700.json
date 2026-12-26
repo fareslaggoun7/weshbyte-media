@@ -1,0 +1,54 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2026-12-26/dz_term.jpg",
+   "prompt": "A sleek modern contactless card reader with a smooth blank black surface and no buttons, standing on a wooden shop counter, warm evening light, plain shelves blurred behind. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_tap2.jpg",
+   "prompt": "A hand holding a plain blank white card just above a smooth blank contactless reader, a glowing ring of light at the contact point, close-up, dark background. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_shop2.jpg",
+   "prompt": "Interior of a small empty neighbourhood shop at evening, warm light, plain shelves with unlabeled boxes, wooden counter in the foreground, no signs. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_box2.jpg",
+   "prompt": "A plain cardboard parcel with no labels on a wooden shop counter, warm light, softly blurred plain background. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_phone.jpg",
+   "prompt": "A smartphone lying on a wooden shop counter, the screen shows only a glowing abstract curved line with three dots, warm evening light, plain background. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_atm2.jpg",
+   "prompt": "A plain cash machine built into a stone wall at night seen from the side, blank glowing screen, no keypad, no signs, empty street. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_hands.jpg",
+   "prompt": "Close-up of two pairs of hands holding one smartphone together on a sofa, only hands visible, warm lamp light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/dt_list2.jpg",
+   "prompt": "A hand holding a smartphone, the screen shows plain colourful horizontal bars of different lengths like a bar chart, nothing else on screen, dark room. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/pb_fire2.jpg",
+   "prompt": "A smartphone held up toward colourful fireworks in a night sky, the phone screen shows one fireworks photo filling the whole screen, no interface. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-26/dt_wifi2.jpg",
+   "prompt": "A cozy living room sofa at night with soft glowing wifi wave arcs floating in the air above it, warm lamp light. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
