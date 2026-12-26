@@ -1,0 +1,106 @@
+{
+ "request": "20261226-041917-27502.json",
+ "finished": "2026-12-26T04:20:51Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-26/dt_list.jpg",
+   "ok": true,
+   "bytes": 261022
+  },
+  {
+   "out": "media/gen/2026-12-26/dt_router.jpg",
+   "ok": true,
+   "bytes": 307829
+  },
+  {
+   "out": "media/gen/2026-12-26/dt_meter.jpg",
+   "ok": true,
+   "bytes": 286019
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_counter.jpg",
+   "ok": true,
+   "bytes": 461312
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_counter2.jpg",
+   "ok": true,
+   "bytes": 525796
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_tap.jpg",
+   "ok": true,
+   "bytes": 373454
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_box.jpg",
+   "ok": true,
+   "bytes": 470062
+  },
+  {
+   "out": "media/gen/2026-12-26/dz_track.jpg",
+   "ok": true,
+   "bytes": 415552
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_family.jpg",
+   "ok": true,
+   "bytes": 261195
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_lock.jpg",
+   "ok": true,
+   "bytes": 214109
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_atm.jpg",
+   "ok": true,
+   "bytes": 561373
+  },
+  {
+   "out": "media/gen/2026-12-26/bm_warn.jpg",
+   "ok": true,
+   "bytes": 111795
+  },
+  {
+   "out": "media/gen/2026-12-26/pl_phones.jpg",
+   "ok": true,
+   "bytes": 236981
+  },
+  {
+   "out": "media/gen/2026-12-26/pb_fireworks.jpg",
+   "ok": true,
+   "bytes": 453458
+  },
+  {
+   "out": "media/gen/2026-12-26/pb_cracked.jpg",
+   "ok": true,
+   "bytes": 513449
+  },
+  {
+   "out": "media/gen/2026-12-26/pb_cloud.jpg",
+   "ok": true,
+   "bytes": 267514
+  },
+  {
+   "out": "media/gen/2026-12-26/sp_highway.jpg",
+   "ok": true,
+   "bytes": 470523
+  },
+  {
+   "out": "media/gen/2026-12-26/sp_gauge.jpg",
+   "ok": true,
+   "bytes": 322996
+  },
+  {
+   "out": "media/gen/2026-12-26/sp_city.jpg",
+   "ok": true,
+   "bytes": 320302
+  },
+  {
+   "out": "media/gen/2026-12-26/sp_tower.jpg",
+   "ok": true,
+   "bytes": 219386
+  }
+ ]
+}
