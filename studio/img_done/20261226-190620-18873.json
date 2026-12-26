@@ -1,0 +1,21 @@
+{
+ "request": "20261226-190620-18873.json",
+ "finished": "2026-12-26T19:06:48Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-26/ed_atm.jpg",
+   "ok": true,
+   "bytes": 349218
+  },
+  {
+   "out": "media/gen/2026-12-26/ed_laptop.jpg",
+   "ok": true,
+   "bytes": 286961
+  },
+  {
+   "out": "media/gen/2026-12-26/ed_card.jpg",
+   "ok": true,
+   "bytes": 435467
+  }
+ ]
+}
