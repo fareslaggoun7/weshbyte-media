@@ -26,7 +26,7 @@ if 'carousel' in what:
     carousel_point(D+'bm_hands.jpg', P+'2026-12-26_carousel_2.jpg', 1, 'حمّلو غير من المتجر', 'من المتاجر الرسمية برك، وعمرك ما تحمّلو من رابط.', 2, T, ai=True)
     carousel_point(D+'bm_warn.jpg', P+'2026-12-26_carousel_3.jpg', 2, 'الكود السري ما يتعطاش', 'لا الكود اللي يوصلك، لا معلومات البطاقة الذهبية، لحتى واحد.', 3, T, ai=True)
     carousel_point(D+'bm_atm2.jpg', P+'2026-12-26_carousel_4.jpg', 3, 'إذا تنصبت عليك', 'روح لشباك آلي تاع البريد ووقّف بريدي موب من خدمات الهاتف، خبّي الميساجات وبلّغ الأمن.', 4, T, ai=True)
-    carousel_cta(D+'bm_lock.jpg', P+'2026-12-26_carousel_5.jpg', 'للشكوى عيّط على 3015', 'سجّلها وابعثها لعايلتك، وتابع واش بايت', ai=True)
+    carousel_cta(D+'bm_lock.jpg', P+'2026-12-26_carousel_5.jpg', 'للشكوى عيّط على 1530', 'سجّلها وابعثها لعايلتك، وتابع واش بايت', ai=True)
 if 'story1' in what:
     story(D+'pl_phones.jpg', P+'2026-12-26_story_1.jpg',
           [('سؤال سريع',80,WHITE,False),('شكون ياكل الداتا تاعك؟',64,INK,True),('تيك توك ولا يوتيوب؟',64,WHITE,False)],
