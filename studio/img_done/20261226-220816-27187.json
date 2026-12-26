@@ -1,0 +1,31 @@
+{
+ "request": "20261226-220816-27187.json",
+ "finished": "2026-12-26T22:08:50Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-27/yt_wall.jpg",
+   "ok": true,
+   "bytes": 458641
+  },
+  {
+   "out": "media/gen/2026-12-27/yt_play.jpg",
+   "ok": true,
+   "bytes": 272535
+  },
+  {
+   "out": "media/gen/2026-12-27/yt_podium.jpg",
+   "ok": true,
+   "bytes": 257690
+  },
+  {
+   "out": "media/gen/2026-12-27/yt_swipe.jpg",
+   "ok": true,
+   "bytes": 237011
+  },
+  {
+   "out": "media/gen/2026-12-27/yt_counter.jpg",
+   "ok": true,
+   "bytes": 512642
+  }
+ ]
+}
