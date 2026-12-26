@@ -1,0 +1,11 @@
+{
+ "request": "20261226-041815-27406.json",
+ "finished": "2026-12-26T04:18:36Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-26/dt_cafe.jpg",
+   "ok": true,
+   "bytes": 400698
+  }
+ ]
+}
