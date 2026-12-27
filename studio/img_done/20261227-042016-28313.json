@@ -1,0 +1,21 @@
+{
+ "request": "20261227-042016-28313.json",
+ "finished": "2026-12-27T04:31:42Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-27/ef_reader.jpg",
+   "ok": true,
+   "bytes": 302998
+  },
+  {
+   "out": "media/gen/2026-12-27/ef_bars.jpg",
+   "ok": true,
+   "bytes": 78365
+  },
+  {
+   "out": "media/gen/2026-12-27/ef_three.jpg",
+   "ok": true,
+   "bytes": 230594
+  }
+ ]
+}
