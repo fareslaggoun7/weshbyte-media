@@ -7,6 +7,9 @@ Never write the page owner's name, in any spelling or script (Latin or Arabic), 
 
 
 
+## Darja wording (his words, 27 Dec 2026: «We say "بزوج" not "بجوج"»)
+In captions, Stories, Reel and picture text write «بزوج» (both, the two of them), never «بجوج», and «زوج» for two (زوج كاميرات), never «جوج». Note: «جوجل» (Google) is a different word and stays as it is.
+
 ## Daily news as picture AND Reel (owner's words, 20 Dec 2026: "Do it both")
 From Mon 21 Dec 2026 the day's news story goes out twice: the picture news card (as before) and a short 10-15 s news Reel of the same story, at a different hour, each with its own caption (8 posts a day on each page). Reel rules: the point in the first 2 seconds, an either/or question in the caption, the follow line on the last scene. Buffer Free holds 10 queued posts per channel, so a day's 8 per channel fit, but never schedule a second day before the first has gone out.
 

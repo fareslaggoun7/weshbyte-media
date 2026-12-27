@@ -33,7 +33,7 @@ if 'ai' in what:
             scene_stripe_title([w('وين',80,400),w('خرج',80),w('الفيديو',90),w('أول مرة؟',110,800,I,G)],'دوّر على المصدر قبل ما تصدّق',dur=3.2),
             scene_outro(OUT)], P+'2026-12-17_reel_aivideo.mp4')
 if 'xiaomi' in what:
-    render([scene_image(D+'xi_phone.jpg',[iw('Xiaomi 18',100),iw('فيه',70,400),ik('جوج كاميرات',100),iw('200 ميغا',100)],'الرئيسية والزوم البيريسكوب 3.2x',dur=3.6),
+    render([scene_image(D+'xi_phone.jpg',[iw('Xiaomi 18',100),iw('فيه',70,400),ik('زوج كاميرات',100),iw('200 ميغا',100)],'الرئيسية والزوم البيريسكوب 3.2x',dur=3.6),
             scene_image(D+'xi_battery.jpg',[iw('بطارية',90),ik('7250 mAh',120)],'شحن 100 واط بالسلك و50 واط بلا سلك',dur=3.4),
             scene_image(D+'xi_night.jpg',[iw('شاشة',90),ik('6.4 بوصة',110)],'ومعالج Snapdragon 8 Elite Gen 6',dur=3.2),
             scene_stripe_title([w('السعر',80,400),w('في الصين',90),w('5499 يوان',110,800,I,G)],'حوالي 820 دولار، وسعر الجزائر مازال ما خرجش',dur=3.6),
