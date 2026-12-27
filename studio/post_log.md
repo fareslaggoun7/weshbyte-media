@@ -95,14 +95,14 @@
 | 2026-12-26 | News card, scoop (Cloudflare picture) | Edahabia holders can turn on online payment at Algérie Poste ATMs | 22:07 | El Khabar 26 Dec 14:06; Echorouk 26 Dec; Ennahar 26 Dec | IG 6b301080eecc05c0d3a2146f / FB 6b301079eecc05c0d3a20df7 | published (owner "Publish the card", Dec 26) |
 | 2026-12-27 | Reel 12 s (Cloudflare pictures) | Most viewed YouTube channels 2026 (MrBeast's chart 1 Jan-18 Dec; vidIQ puts Cadel and Mia first); Shorts view counting since Mar 2025; Oum Walid top Algerian channel by subscribers | 22:00 | MrBeast on X via Memeburn 22 Dec; Indian Television (vidIQ) 21 Dec; vidIQ 24 Dec, 13 Dec; TechCrunch 26 Mar 2025 | 6b303b5deecc05c0d3b1b2c8 / 6b303b5d37f76de5f0a6adf1 | scheduled (owner yes, Dec 26 night; one of 27 Dec Reel places) |
 
-## 2026-12-27 (Sun) — drafts, waiting for the owner's yes
+## 2026-12-27 (Sun) — scheduled on the owner's yes (11:00 Doha)
 | Doha | Post | IG id | FB id | Status |
 |---|---|---|---|---|
-| 10:30 | Edahabia refused at TPE Reel | 6b30954db240e18b873f802b | 6b30954db240e18b873f802c | draft |
-| 12:30 | Fake "money received" SMS card | 6b30954d6a8dfd2bf7874844 | 6b30954d37f76de5f0c357af | draft |
-| 13:00 | TikTok Recap Reel (test slot) | 6b30954ec0bef71c690df350 | 6b30954e3b7750b7ea4c8862 | draft |
-| 14:30 | Baridi Mob carousel (reused 26 Dec, 1530) | 6b2f421a2b0a87107419f6e3 | 6b2f421a1190b2fe84defdf8 | draft |
-| 17:30 | Poll Story (fake SMS) | 6b30954e37f76de5f0c357b1 | 6b30954fc0bef71c690df352 | draft |
-| 20:30 | Teaser Story (YouTube Reel) | 6b30954f7c55a0d3257669a4 | 6b30954f08ffecf39ec4b73c | draft |
-| 21:00 | Fake SMS news Reel | 6b30954f6a8dfd2bf7874845 | 6b30955008ffecf39ec4b73d | draft |
+| 11:30 (moved from 10:30) | Edahabia refused at TPE Reel | 6b30954db240e18b873f802b | 6b30954db240e18b873f802c | scheduled (owner yes, Dec 27 11:00) |
+| 12:30 | Fake "money received" SMS card | 6b30954d6a8dfd2bf7874844 | 6b30954d37f76de5f0c357af | scheduled (owner yes, Dec 27 11:00) |
+| 13:00 | TikTok Recap Reel (test slot) | 6b30954ec0bef71c690df350 | 6b30954e3b7750b7ea4c8862 | scheduled (owner yes, Dec 27 11:00) |
+| 14:30 | Baridi Mob carousel (reused 26 Dec, 1530) | 6b2f421a2b0a87107419f6e3 | 6b2f421a1190b2fe84defdf8 | scheduled (owner yes, Dec 27 11:00) |
+| 17:30 | Poll Story (fake SMS) | 6b30954e37f76de5f0c357b1 | 6b30954fc0bef71c690df352 | scheduled (owner yes, Dec 27 11:00) |
+| 20:30 | Teaser Story (YouTube Reel) | 6b30954f7c55a0d3257669a4 | 6b30954f08ffecf39ec4b73c | scheduled (owner yes, Dec 27 11:00) |
+| 21:00 | Fake SMS news Reel | 6b30954f6a8dfd2bf7874845 | 6b30955008ffecf39ec4b73d | scheduled (owner yes, Dec 27 11:00) |
 | 22:00 | YouTube top channels Reel | 6b303b5deecc05c0d3b1b2c8 | 6b303b5d37f76de5f0a6adf1 | scheduled (owner yes, Dec 26 night) |
