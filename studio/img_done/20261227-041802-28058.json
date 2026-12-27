@@ -1,0 +1,11 @@
+{
+ "request": "20261227-041802-28058.json",
+ "finished": "2026-12-27T04:18:27Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-27/ef_term.jpg",
+   "ok": true,
+   "bytes": 430863
+  }
+ ]
+}
