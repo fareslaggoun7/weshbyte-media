@@ -1,0 +1,66 @@
+{
+ "request": "20261227-041858-28149.json",
+ "finished": "2026-12-27T04:19:41Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-27/ef_hand.jpg",
+   "ok": true,
+   "bytes": 362352
+  },
+  {
+   "out": "media/gen/2026-12-27/ef_phone.jpg",
+   "ok": true,
+   "bytes": 364286
+  },
+  {
+   "out": "media/gen/2026-12-27/ef_screen.jpg",
+   "ok": true,
+   "bytes": 396484
+  },
+  {
+   "out": "media/gen/2026-12-27/sm_face.jpg",
+   "ok": true,
+   "bytes": 90804
+  },
+  {
+   "out": "media/gen/2026-12-27/sm_bubble.jpg",
+   "ok": true,
+   "bytes": 162287
+  },
+  {
+   "out": "media/gen/2026-12-27/sm_hood.jpg",
+   "ok": true,
+   "bytes": 143616
+  },
+  {
+   "out": "media/gen/2026-12-27/sm_red.jpg",
+   "ok": true,
+   "bytes": 222811
+  },
+  {
+   "out": "media/gen/2026-12-27/sm_night.jpg",
+   "ok": true,
+   "bytes": 318719
+  },
+  {
+   "out": "media/gen/2026-12-27/tt_album.jpg",
+   "ok": true,
+   "bytes": 377155
+  },
+  {
+   "out": "media/gen/2026-12-27/tt_polaroid.jpg",
+   "ok": true,
+   "bytes": 337037
+  },
+  {
+   "out": "media/gen/2026-12-27/tt_couch.jpg",
+   "ok": true,
+   "bytes": 157637
+  },
+  {
+   "out": "media/gen/2026-12-27/tt_city.jpg",
+   "ok": true,
+   "bytes": 570011
+  }
+ ]
+}
