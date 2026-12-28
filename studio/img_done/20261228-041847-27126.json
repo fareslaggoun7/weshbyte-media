@@ -1,0 +1,41 @@
+{
+ "request": "20261228-041847-27126.json",
+ "finished": "2026-12-28T04:19:29Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-28/st_full.jpg",
+   "ok": true,
+   "bytes": 230124
+  },
+  {
+   "out": "media/gen/2026-12-28/st_dust.jpg",
+   "ok": true,
+   "bytes": 376364
+  },
+  {
+   "out": "media/gen/2026-12-28/st_blocks.jpg",
+   "ok": true,
+   "bytes": 313269
+  },
+  {
+   "out": "media/gen/2026-12-28/st_clean.jpg",
+   "ok": true,
+   "bytes": 315197
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_search.jpg",
+   "ok": true,
+   "bytes": 248329
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_desk.jpg",
+   "ok": true,
+   "bytes": 250631
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_stadium.jpg",
+   "ok": true,
+   "bytes": 610297
+  }
+ ]
+}
