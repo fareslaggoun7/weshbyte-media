@@ -98,23 +98,23 @@
 ## 2026-12-27 (Sun) — scheduled on the owner's yes (11:00 Doha)
 | Doha | Post | IG id | FB id | Status |
 |---|---|---|---|---|
-| 11:30 (moved from 10:30) | Edahabia refused at TPE Reel | 6b30954db240e18b873f802b | 6b30954db240e18b873f802c | scheduled (owner yes, Dec 27 11:00) |
-| 12:30 | Fake "money received" SMS card | 6b30954d6a8dfd2bf7874844 | 6b30954d37f76de5f0c357af | scheduled (owner yes, Dec 27 11:00) |
-| 13:00 | TikTok Recap Reel (test slot) | 6b30954ec0bef71c690df350 | 6b30954e3b7750b7ea4c8862 | scheduled (owner yes, Dec 27 11:00) |
-| 14:30 | Baridi Mob carousel (reused 26 Dec, 1530) | 6b2f421a2b0a87107419f6e3 | 6b2f421a1190b2fe84defdf8 | scheduled (owner yes, Dec 27 11:00) |
-| 17:30 | Poll Story (fake SMS) | 6b30954e37f76de5f0c357b1 | 6b30954fc0bef71c690df352 | scheduled (owner yes, Dec 27 11:00) |
-| 20:30 | Teaser Story (YouTube Reel) | 6b30954f7c55a0d3257669a4 | 6b30954f08ffecf39ec4b73c | scheduled (owner yes, Dec 27 11:00) |
-| 21:00 | Fake SMS news Reel | 6b30954f6a8dfd2bf7874845 | 6b30955008ffecf39ec4b73d | scheduled (owner yes, Dec 27 11:00) |
-| 22:00 | YouTube top channels Reel | 6b303b5deecc05c0d3b1b2c8 | 6b303b5d37f76de5f0a6adf1 | scheduled (owner yes, Dec 26 night) |
+| 11:30 (moved from 10:30) | Edahabia refused at TPE Reel | 6b30954db240e18b873f802b | 6b30954db240e18b873f802c | sent (Buffer, read 28 Dec) |
+| 12:30 | Fake "money received" SMS card | 6b30954d6a8dfd2bf7874844 | 6b30954d37f76de5f0c357af | sent (Buffer, read 28 Dec) |
+| 13:00 | TikTok Recap Reel (test slot) | 6b30954ec0bef71c690df350 | 6b30954e3b7750b7ea4c8862 | sent (Buffer, read 28 Dec) |
+| 14:30 | Baridi Mob carousel (reused 26 Dec, 1530) | 6b2f421a2b0a87107419f6e3 | 6b2f421a1190b2fe84defdf8 | sent (Buffer, read 28 Dec) |
+| 17:30 | Poll Story (fake SMS) | 6b30954e37f76de5f0c357b1 | 6b30954fc0bef71c690df352 | sent (Buffer, read 28 Dec) |
+| 20:30 | Teaser Story (YouTube Reel) | 6b30954f7c55a0d3257669a4 | 6b30954f08ffecf39ec4b73c | sent (Buffer, read 28 Dec) |
+| 21:00 | Fake SMS news Reel | 6b30954f6a8dfd2bf7874845 | 6b30955008ffecf39ec4b73d | sent (Buffer, read 28 Dec) |
+| 22:00 | YouTube top channels Reel | 6b303b5deecc05c0d3b1b2c8 | 6b303b5d37f76de5f0a6adf1 | sent (Buffer, read 28 Dec) |
 
-## 2026-12-28 (Mon) — drafts, waiting for the owner's yes
+## 2026-12-28 (Mon) — scheduled on the owner's yes (09:36 Doha)
 | Doha | Post | Sources | IG id | FB id | Status |
 |---|---|---|---|---|---|
-| 10:30 | Free up phone storage Reel 12 s | Apple Support 108429; Files by Google Help 9713869 | 6b31e4e5da623337d271c5b3 | 6b31e4e57b4f623d92c24158 | draft |
-| 12:30 | What Algerians searched in 2026, card | Echorouk 22 Dec; ObservAlgérie 24 Dec (no official Google ranking for Algeria) | 6b31e4e631208f43e1d77dfa | 6b31e4e631208f43e1d78472 | draft |
-| 15:00 | Data usage Reel (reused 26 Dec draft, unchanged) | Apple Support 109323; Google Pixel Help 2819524 | 6b2f42191190b2fe84defdf5 | 6b2f42199150bd720a871d50 | draft |
-| 16:00 | Poll Story: ChatGPT or Gemini | - | 6b31e4e6463a1e3678b4f85d | 6b31e4e7cd21efd262e3a8dc | draft |
-| 17:00 | Carousel 5 slides: 4 things before 2027 (test slot) | Google One Help; Apple Support; Files by Google Help; WhatsApp Help via Notebookcheck; Algerie360 22 Dec | 6b31e4e765381f754b85fc7b | 6b31e4e77b4f623d92c24463 | draft |
-| 20:30 | Teaser Story: WhatsApp in 2027 | - | 6b31e4e7da623337d271c5da | 6b31e4e8da623337d271c5dc | draft |
-| 21:00 | News Reel: AI in Algerians' 2026 searches | Echorouk 22 Dec; ObservAlgérie 24 Dec | 6b31e4e831208f43e1d78474 | 6b31e4e8da623337d271c5dd | draft |
-| 22:00 | WhatsApp in 2027 Reel 12 s | WhatsApp Help via Notebookcheck 6 Sep; heise; Legit.ng 25 Dec (no official 2027 list) | 6b31e4e9463a1e3678b4f88a | 6b31e4e9cd21efd262e3a8de | draft |
+| 10:30 | Free up phone storage Reel 12 s | Apple Support 108429; Files by Google Help 9713869 | 6b31e4e5da623337d271c5b3 | 6b31e4e57b4f623d92c24158 | scheduled (owner yes, Dec 28 09:36) |
+| 12:30 | What Algerians searched in 2026, card | Echorouk 22 Dec; ObservAlgérie 24 Dec (no official Google ranking for Algeria) | 6b31e4e631208f43e1d77dfa | 6b31e4e631208f43e1d78472 | scheduled (owner yes, Dec 28 09:36) |
+| 15:00 | Data usage Reel (reused 26 Dec draft, unchanged) | Apple Support 109323; Google Pixel Help 2819524 | 6b2f42191190b2fe84defdf5 | 6b2f42199150bd720a871d50 | scheduled (owner yes, Dec 28 09:36) |
+| 16:00 | Poll Story: ChatGPT or Gemini | - | 6b31e4e6463a1e3678b4f85d | 6b31e4e7cd21efd262e3a8dc | scheduled (owner yes, Dec 28 09:36) |
+| 17:00 | Carousel 5 slides: 4 things before 2027 (test slot) | Google One Help; Apple Support; Files by Google Help; WhatsApp Help via Notebookcheck; Algerie360 22 Dec | 6b31e4e765381f754b85fc7b | 6b31e4e77b4f623d92c24463 | scheduled (owner yes, Dec 28 09:36) |
+| 20:30 | Teaser Story: WhatsApp in 2027 | - | 6b31e4e7da623337d271c5da | 6b31e4e8da623337d271c5dc | scheduled (owner yes, Dec 28 09:36) |
+| 21:00 | News Reel: AI in Algerians' 2026 searches | Echorouk 22 Dec; ObservAlgérie 24 Dec | 6b31e4e831208f43e1d78474 | 6b31e4e8da623337d271c5dd | scheduled (owner yes, Dec 28 09:36) |
+| 22:00 | WhatsApp in 2027 Reel 12 s | WhatsApp Help via Notebookcheck 6 Sep; heise; Legit.ng 25 Dec (no official 2027 list) | 6b31e4e9463a1e3678b4f88a | 6b31e4e9cd21efd262e3a8de | scheduled (owner yes, Dec 28 09:36) |
