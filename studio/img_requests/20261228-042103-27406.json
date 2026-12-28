@@ -1,0 +1,19 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2026-12-28/sr_search2.jpg",
+   "prompt": "a smartphone standing on a dark desk at night, its blank screen glowing with one empty rounded search bar and a small magnifier circle, no letters. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_ball.jpg",
+   "prompt": "a football resting on green grass at dusk with bright floodlight glow behind it, shallow depth of field, no stands, no signs. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_bay.jpg",
+   "prompt": "a modern seaside bay at night with apartment blocks and a long lit promenade reflecting on calm water, no domes, no towers. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
