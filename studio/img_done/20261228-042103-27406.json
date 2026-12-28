@@ -1,0 +1,21 @@
+{
+ "request": "20261228-042103-27406.json",
+ "finished": "2026-12-28T04:21:34Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-28/sr_search2.jpg",
+   "ok": true,
+   "bytes": 85065
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_ball.jpg",
+   "ok": true,
+   "bytes": 525447
+  },
+  {
+   "out": "media/gen/2026-12-28/sr_bay.jpg",
+   "ok": true,
+   "bytes": 378369
+  }
+ ]
+}
