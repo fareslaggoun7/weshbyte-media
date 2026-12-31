@@ -1,0 +1,46 @@
+{
+ "request": "20261231-104217-14832.json",
+ "finished": "2026-12-31T10:43:12Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-31/t7_phone.jpg",
+   "ok": true,
+   "bytes": 247166
+  },
+  {
+   "out": "media/gen/2026-12-31/t7_pendant.jpg",
+   "ok": true,
+   "bytes": 128012
+  },
+  {
+   "out": "media/gen/2026-12-31/t7_robot.jpg",
+   "ok": true,
+   "bytes": 447236
+  },
+  {
+   "out": "media/gen/2026-12-31/t7_flex.jpg",
+   "ok": true,
+   "bytes": 119258
+  },
+  {
+   "out": "media/gen/2026-12-31/ny_balcony.jpg",
+   "ok": true,
+   "bytes": 377841
+  },
+  {
+   "out": "media/gen/2026-12-31/ny_tripod.jpg",
+   "ok": true,
+   "bytes": 370389
+  },
+  {
+   "out": "media/gen/2026-12-31/ny_sky.jpg",
+   "ok": true,
+   "bytes": 324967
+  },
+  {
+   "out": "media/gen/2026-12-31/ny_ask.jpg",
+   "ok": true,
+   "bytes": 221628
+  }
+ ]
+}
