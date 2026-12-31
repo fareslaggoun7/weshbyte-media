@@ -1,0 +1,11 @@
+{
+ "request": "20261231-104336-15002.json",
+ "finished": "2026-12-31T10:44:17Z",
+ "results": [
+  {
+   "out": "media/gen/2026-12-31/t7_robot2.jpg",
+   "ok": true,
+   "bytes": 427660
+  }
+ ]
+}
