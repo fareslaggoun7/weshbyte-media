@@ -118,3 +118,12 @@
 | 20:30 | Teaser Story: WhatsApp in 2027 | - | 6b31e4e7da623337d271c5da | 6b31e4e8da623337d271c5dc | scheduled (owner yes, Dec 28 09:36) |
 | 21:00 | News Reel: AI in Algerians' 2026 searches | Echorouk 22 Dec; ObservAlgérie 24 Dec | 6b31e4e831208f43e1d78474 | 6b31e4e8da623337d271c5dd | scheduled (owner yes, Dec 28 09:36) |
 | 22:00 | WhatsApp in 2027 Reel 12 s | WhatsApp Help via Notebookcheck 6 Sep; heise; Legit.ng 25 Dec (no official 2027 list) | 6b31e4e9463a1e3678b4f88a | 6b31e4e9cd21efd262e3a8de | scheduled (owner yes, Dec 28 09:36) |
+
+## 2026-12-31 (New Year's Eve; drafts built on check-in refresh, waiting for the owner's yes)
+No posts went out 29-31 Dec (session usage limit after 28 Dec).
+
+| Date | Type | Topic | Time (Doha) | Source | Buffer IG / FB | Status |
+|---|---|---|---|---|---|---|
+| 2026-12-31 | Story | Poll: iPhone or robot in 2027? | 20:30 | - | 6b3632af897ea2906602fb38 / 6b3632af0ddb17bb3e5de05b | draft |
+| 2026-12-31 | Reel 12 s (Cloudflare pictures) | What tech 2027 may bring: 20th-anniversary iPhone among ~15 Apple products (Bloomberg), OpenAI screenless device (Fortune), Samsung home robot maybe at CES Jan (Reuters); reported, not announced | 21:00 | Al Jazeera 27 Dec | 6b3632ad897ea2906602fa04 / 6b3632ae6fcef7f14c7ab29f | draft |
+| 2026-12-31 | Reel 12 s (Cloudflare pictures) | NYE night photos: iPhone 11+ Night mode turns on by itself, Pixel Night Sight, hold still | 22:00 | Apple Support 102519; Pixel Camera Help 9708795 | 6b3632ae6fcef7f14c7ab2a0 / 6b3632ae2d966fc1e3214dd5 | draft |
