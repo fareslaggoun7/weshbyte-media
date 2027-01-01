@@ -1,0 +1,41 @@
+{
+ "request": "20270101-041914-26209.json",
+ "finished": "2027-01-01T04:19:52Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-01/wa_dawn.jpg",
+   "ok": true,
+   "bytes": 286696
+  },
+  {
+   "out": "media/gen/2027-01-01/wa_lock.jpg",
+   "ok": true,
+   "bytes": 162774
+  },
+  {
+   "out": "media/gen/2027-01-01/wa_cafe.jpg",
+   "ok": true,
+   "bytes": 454037
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_tap.jpg",
+   "ok": true,
+   "bytes": 450014
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_grocery.jpg",
+   "ok": true,
+   "bytes": 499903
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_coins.jpg",
+   "ok": true,
+   "bytes": 455352
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_glass.jpg",
+   "ok": true,
+   "bytes": 254955
+  }
+ ]
+}
