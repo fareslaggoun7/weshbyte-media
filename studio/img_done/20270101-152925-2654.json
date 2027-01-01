@@ -1,0 +1,16 @@
+{
+ "request": "20270101-152925-2654.json",
+ "finished": "2027-01-01T15:29:55Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-01/gk_code.jpg",
+   "ok": true,
+   "bytes": 410089
+  },
+  {
+   "out": "media/gen/2027-01-01/gk_chip.jpg",
+   "ok": true,
+   "bytes": 524993
+  }
+ ]
+}
