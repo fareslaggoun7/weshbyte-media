@@ -1,0 +1,41 @@
+{
+ "request": "20270101-042009-26318.json",
+ "finished": "2027-01-01T04:20:44Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-01/ex_desk.jpg",
+   "ok": true,
+   "bytes": 395321
+  },
+  {
+   "out": "media/gen/2027-01-01/ex_card.jpg",
+   "ok": true,
+   "bytes": 332119
+  },
+  {
+   "out": "media/gen/2027-01-01/tt_phone.jpg",
+   "ok": true,
+   "bytes": 218515
+  },
+  {
+   "out": "media/gen/2027-01-01/tt_prints.jpg",
+   "ok": true,
+   "bytes": 637464
+  },
+  {
+   "out": "media/gen/2027-01-01/ca_pos.jpg",
+   "ok": true,
+   "bytes": 394565
+  },
+  {
+   "out": "media/gen/2027-01-01/ca_ledger.jpg",
+   "ok": true,
+   "bytes": 452777
+  },
+  {
+   "out": "media/gen/2027-01-01/ca_cover.jpg",
+   "ok": true,
+   "bytes": 318832
+  }
+ ]
+}
