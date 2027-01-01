@@ -1,0 +1,39 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2027-01-01/wa_dawn.jpg",
+   "prompt": "a smartphone glowing softly on a wooden bedside table at dawn, blue morning light through curtains, dark screen, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-01/wa_lock.jpg",
+   "prompt": "a glowing green padlock made of light floating above a simple speech bubble shape, dark background, soft bokeh, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-01/wa_cafe.jpg",
+   "prompt": "a hand holding a smartphone at a cafe table with a cup of coffee, warm morning light, phone screen dark, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_tap.jpg",
+   "prompt": "close up of a bank card tapping a small card payment terminal on a shop counter, terminal screen dark, warm light, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_grocery.jpg",
+   "prompt": "a small neighborhood grocery shop counter in the evening with fruit crates and warm lights, blurred background, no signs, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_coins.jpg",
+   "prompt": "a few coins and a blank bank card side by side on a dark wooden table, soft green rim light, close up, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_glass.jpg",
+   "prompt": "an hourglass on a desk beside a smartphone, soft green light, dark calm background, no text, no letters, no numbers, no logos. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
