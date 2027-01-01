@@ -1,0 +1,36 @@
+{
+ "request": "20270101-042109-26488.json",
+ "finished": "2027-01-01T04:21:42Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-01/pay_tap2.jpg",
+   "ok": true,
+   "bytes": 448253
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_shop2.jpg",
+   "ok": true,
+   "bytes": 538368
+  },
+  {
+   "out": "media/gen/2027-01-01/pay_coins2.jpg",
+   "ok": true,
+   "bytes": 427878
+  },
+  {
+   "out": "media/gen/2027-01-01/ex_card2.jpg",
+   "ok": true,
+   "bytes": 459736
+  },
+  {
+   "out": "media/gen/2027-01-01/tt_prints2.jpg",
+   "ok": true,
+   "bytes": 770559
+  },
+  {
+   "out": "media/gen/2027-01-01/ca_cover2.jpg",
+   "ok": true,
+   "bytes": 437390
+  }
+ ]
+}
