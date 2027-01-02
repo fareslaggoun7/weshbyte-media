@@ -1,0 +1,36 @@
+{
+ "request": "20270102-041821-9747.json",
+ "finished": "2027-01-02T04:18:58Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-02/cr_city.jpg",
+   "ok": true,
+   "bytes": 524097
+  },
+  {
+   "out": "media/gen/2027-01-02/rb_ball.jpg",
+   "ok": true,
+   "bytes": 462812
+  },
+  {
+   "out": "media/gen/2027-01-02/rb_sofa.jpg",
+   "ok": true,
+   "bytes": 636503
+  },
+  {
+   "out": "media/gen/2027-01-02/rb_groc.jpg",
+   "ok": true,
+   "bytes": 623981
+  },
+  {
+   "out": "media/gen/2027-01-02/dt_phone.jpg",
+   "ok": true,
+   "bytes": 243382
+  },
+  {
+   "out": "media/gen/2027-01-02/dt_cafe.jpg",
+   "ok": true,
+   "bytes": 564875
+  }
+ ]
+}
