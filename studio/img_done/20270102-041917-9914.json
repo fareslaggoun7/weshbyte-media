@@ -1,0 +1,21 @@
+{
+ "request": "20270102-041917-9914.json",
+ "finished": "2027-01-02T04:19:50Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-02/rb_ball2.jpg",
+   "ok": true,
+   "bytes": 438849
+  },
+  {
+   "out": "media/gen/2027-01-02/ld_laptop2.jpg",
+   "ok": true,
+   "bytes": 139266
+  },
+  {
+   "out": "media/gen/2027-01-02/ap_travel.jpg",
+   "ok": true,
+   "bytes": 301318
+  }
+ ]
+}
