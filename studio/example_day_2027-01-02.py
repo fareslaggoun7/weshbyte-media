@@ -20,7 +20,7 @@ if 'linked' in what:
             scene_image(Y1+'wa_lock.jpg',[iw('لقيت جهاز غريب',84),ik('ولا كلش نظيف؟',90)],'قولولنا في الكومنتير',dur=2.0),
             scene_outro(OUT,dur=2.0)], P+'2027-01-02_reel_linked_devices.mp4')
 if 'news' in what:
-    news_card(D+'ap_stamp.jpg', P+'2027-01-02_news_apostille.jpg', 'الأبوستيل ولا يشمل وثائق كامل الوزارات', tag='رقمنة', source='وزارة الخارجية', ai=True)
+    news_card(D+'ap_stamp.jpg', P+'2027-01-02_news_apostille.jpg', 'الأبوستيل ولّى يشمل وثائق كامل الوزارات', tag='رقمنة', source='وزارة الخارجية', ai=True)
 if 'carousel' in what:
     T=5
     carousel_cover(D+'cr_city.jpg', P+'2027-01-02_carousel_1.jpg', 'الأنترنت في الجزائر', tag='أرقام', sub='بالأرقام، اسحب', ai=True)
