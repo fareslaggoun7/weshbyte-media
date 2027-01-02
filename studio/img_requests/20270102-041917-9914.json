@@ -1,0 +1,19 @@
+{
+ "items": [
+  {
+   "out": "media/gen/2027-01-02/rb_ball2.jpg",
+   "prompt": "a silver humanoid robot kicking a white football on an empty grass field at dusk, open sky, trees far away, generic design, no text, no letters, no numbers, no logos, no signs, no faces. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-02/ld_laptop2.jpg",
+   "prompt": "an open laptop alone on a dark wooden desk at night, the screen a plain soft green glow, minimal, no text, no letters, no numbers, no logos, no signs, no faces. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  },
+  {
+   "out": "media/gen/2027-01-02/ap_travel.jpg",
+   "prompt": "a plain dark folder of blank papers resting on a hard suitcase by a large bright window, soft morning light, no text, no letters, no numbers, no logos, no signs, no faces. Cinematic editorial photo-illustration, natural realistic colours, dark moody shadows, a single small touch of lime green light, clean composition, high detail. No text, no letters, no numbers, no logos, no brand marks, no watermarks, no human faces.",
+   "steps": 4
+  }
+ ]
+}
