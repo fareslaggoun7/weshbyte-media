@@ -146,7 +146,7 @@ No posts went out 29-31 Dec (session usage limit after 28 Dec).
 | Date | Type | Story | Time | Source | Buffer IG / FB | Status |
 |---|---|---|---|---|---|---|
 | 2027-01-02 | Reel 12 s (Cloudflare pictures) | WhatsApp linked devices: where to check and log out | 10:30 | WhatsApp Help Center | 6b387bd36f411e80c7d99de6 / 6b387bd385d68a419c9504f4 | draft |
-| 2027-01-02 | News card (Cloudflare picture) | Apostille now covers all ministries from 1 Jan 2027, online or at the issuing office | 12:30 | Foreign Affairs via Ennahar 31 Dec + TSA 1 Jan | 6b387bd45491fab3508420b4 / 6b387bd485d68a419c9504f5 | draft |
+| 2027-01-02 | News card (Cloudflare picture) | Apostille now covers all ministries from 1 Jan 2027, online or at the issuing office (title fixed to «ولّى يشمل»; platform address removed, TSA only) | 12:30 | Foreign Affairs via Ennahar 31 Dec + TSA 1 Jan | 6b387bd45491fab3508420b4 / 6b387bd485d68a419c9504f5 | draft |
 | 2027-01-02 | Carousel 5 slides | Internet in Algeria in numbers (mobile lines, 12.79 GB, 7.2M fixed, Ooredoo 5G all wilayas); capacity slide dropped (covered 24 Dec) | 14:30 | Minister at APN 22 Dec via Algerie360 + ARPCE via Maghreb Emergent | 6b387c046f411e80c7d9a8b1 / 6b387c046f411e80c7d9a8ba | draft |
 | 2027-01-02 | Story | Poll: mobile or fibre at home? | 15:00 | - | 6b387c05392b2fb2d312eee5 / 6b387c054ded4d9c9151fc37 | draft |
 | 2027-01-02 | Story | Teaser: data Reel tonight 21:30 DZ | 20:30 | - | 6b387c055491fab350842dc3 / 6b387c0657624d7ef720545c | draft |
