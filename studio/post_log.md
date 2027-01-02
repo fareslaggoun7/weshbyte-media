@@ -141,3 +141,15 @@ No posts went out 29-31 Dec (session usage limit after 28 Dec).
 | 2027-01-01 | News Reel 12 s (Cloudflare pictures) | 10% tax cut for merchants whose customers pay electronically (same story as card) | 21:00 | Echorouk 31 Dec | 6b372b085871fb99d539fda3 / 6b372b085871fb99d539fda4 | scheduled (owner yes, Jan 1) |
 | 2027-01-01 | Reel 12 s (Cloudflare pictures) | TikTok "My 2026 exit song" trend | 22:00 | Fast Company 28 Dec | 6b372b0885d68a419c038e66 / 6b372b0957624d7ef78d6196 | scheduled (owner yes, Jan 1) |
 | 2027-01-01 | Scoop card (Cloudflare picture) | Grok 5 beta (31 Dec): coding/engineering model; ~60% faster first reply in Grok Bot (company figure); Ultra + beta requests; API half price for selected companies | published 18:31 FB, 18:31 IG | SpaceX Super Intelligence via 9to5Mac + TestingCatalog, 31 Dec | 6b37c6ba5491fab350352034 / 6b37c6af57624d7ef7ce4182 | published (owner yes, Jan 1) |
+
+## 2 Jan 2027 (Sat) — drafts, waiting for the owner's yes (times Doha)
+| Date | Type | Story | Time | Source | Buffer IG / FB | Status |
+|---|---|---|---|---|---|---|
+| 2027-01-02 | Reel 12 s (Cloudflare pictures) | WhatsApp linked devices: where to check and log out | 10:30 | WhatsApp Help Center | 6b387bd36f411e80c7d99de6 / 6b387bd385d68a419c9504f4 | draft |
+| 2027-01-02 | News card (Cloudflare picture) | Apostille now covers all ministries from 1 Jan 2027, online or at the issuing office | 12:30 | Foreign Affairs via Ennahar 31 Dec + TSA 1 Jan | 6b387bd45491fab3508420b4 / 6b387bd485d68a419c9504f5 | draft |
+| 2027-01-02 | Carousel 5 slides | Internet in Algeria in numbers (mobile lines, 12.79 GB, 7.2M fixed, Ooredoo 5G all wilayas); capacity slide dropped (covered 24 Dec) | 14:30 | Minister at APN 22 Dec via Algerie360 + ARPCE via Maghreb Emergent | 6b387c046f411e80c7d9a8b1 / 6b387c046f411e80c7d9a8ba | draft |
+| 2027-01-02 | Story | Poll: mobile or fibre at home? | 15:00 | - | 6b387c05392b2fb2d312eee5 / 6b387c054ded4d9c9151fc37 | draft |
+| 2027-01-02 | Story | Teaser: data Reel tonight 21:30 DZ | 20:30 | - | 6b387c055491fab350842dc3 / 6b387c0657624d7ef720545c | draft |
+| 2027-01-02 | News Reel 12 s (Cloudflare pictures) | Apostille (same story as card) | 21:00 | as card | 6b387c1c57624d7ef7205e7e / 6b387c1c57624d7ef7205e7f | draft |
+| 2027-01-02 | Reel 12 s (Cloudflare pictures) | Tesla Optimus Gen 3 video; Tesla says no teleop; Forbes notes 2024 teleop and possible Gen 2 chore clips | 22:00 | Tesla via Forbes 31 Dec | 6b387c1d4ded4d9c915204a6 / 6b387c1d57624d7ef7205e8b | draft |
+| 2027-01-02 | Reel 12 s (Cloudflare pictures) | 12.79 GB a month per mobile internet subscription, Q2 2026 (+35%) | 23:30 | ARPCE via Maghreb Emergent | 6b387c1d57624d7ef7205e8c / 6b387c1e57624d7ef7205e8d | draft |

@@ -551,3 +551,35 @@ FB Reels ~200 at any hour; Oran Reel (network speed + "share your number") 1,384
 
 Card vs Reel, sovereign AI (24 Dec): card 2 FB / 0 IG, Reel 194 FB / 3 IG. HPC-IA (25 Dec) still under 24 h.
 IG sound test planned for 26 Dec could not run: Buffer search_instagram_audio refuses because the IG channel is not connected through Facebook Login. All 26 Dec IG Reels go out without a sound, as before.
+
+## Read 2 Jan 2027 (morning planner)
+| Date | Algeria time | Post | FB reach | IG reach | Note |
+|---|---|---|---|---|---|
+| 2026-12-26 | 19:01 | Djezzy Reel | 256 | 9 | |
+| 2026-12-26 | 20:01 | Photo backup Reel | 183 | 6 | |
+| 2026-12-26 | 20:07 | Edahabia card | 0 | 0 | |
+| 2026-12-26 | 21:31 | 5GMARK Reel | 169 | 0 | |
+| 2026-12-27 | 09:30 | TPE Reel | 219 | 10 | |
+| 2026-12-27 | 10:30 | Fake SMS card | 2 | 0 | |
+| 2026-12-27 | 11:00 | TikTok Recap Reel | 193 | 0 | |
+| 2026-12-27 | 15:30, 18:30 | Stories | 0 | 0 | |
+| 2026-12-27 | 19:02 | Fake SMS Reel | 195 | 2 | |
+| 2026-12-27 | 20:01 | YouTube Reel | 214 | 2 | |
+| 2026-12-28 | 08:30 | Storage Reel | 226 | 21 | |
+| 2026-12-28 | 10:30 | Searches card | 0 | 0 | |
+| 2026-12-28 | 14:01, 18:31 | Stories | 0 | 0 | |
+| 2026-12-28 | 15:01 | Carousel | 0 | 0 | |
+| 2026-12-28 | 19:03 | AI searches Reel | 183 | 5 | |
+| 2026-12-28 | 20:02 | WhatsApp 2027 Reel | 212 | 5 | |
+| 2026-12-31 | 18:31 | Story | 0 | 0 | |
+| 2026-12-31 | 19:02 | 2027 tech Reel | 193 | 17 | |
+| 2026-12-31 | 20:01 | Night photo Reel | 138 | 8 | |
+| 2027-01-01 | 08:30 | WhatsApp PIN Reel | 257 | 5 | early read |
+| 2027-01-01 | 10:00 | Finance card | 1 | 0 | early read |
+| 2027-01-01 | 14:01 | Carousel | 1 | 0 | early read |
+| 2027-01-01 | 15:01 | BEM/BAC Reel | 190 | 0 | early read |
+| 2027-01-01 | 16:31 | Grok 5 card | 1 | 0 | early read |
+| 2027-01-01 | 19:03 | Finance Reel | 214 | 3 | early read |
+| 2027-01-01 | 20:02 | Exit song Reel | 236 | 0 | early read |
+
+Reels keep landing at 138-257 on FB; cards, carousels and Stories stay at 0-2. Best this week: WhatsApp PIN Reel (1 Jan, 257 FB).
