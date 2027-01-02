@@ -1,0 +1,41 @@
+{
+ "request": "20270102-041737-9638.json",
+ "finished": "2027-01-02T04:18:13Z",
+ "results": [
+  {
+   "out": "media/gen/2027-01-02/ld_laptop.jpg",
+   "ok": true,
+   "bytes": 196014
+  },
+  {
+   "out": "media/gen/2027-01-02/ld_tap.jpg",
+   "ok": true,
+   "bytes": 100694
+  },
+  {
+   "out": "media/gen/2027-01-02/ap_stamp.jpg",
+   "ok": true,
+   "bytes": 427526
+  },
+  {
+   "out": "media/gen/2027-01-02/ap_plane.jpg",
+   "ok": true,
+   "bytes": 432574
+  },
+  {
+   "out": "media/gen/2027-01-02/ap_airport.jpg",
+   "ok": true,
+   "bytes": 398800
+  },
+  {
+   "out": "media/gen/2027-01-02/cr_tower.jpg",
+   "ok": true,
+   "bytes": 427406
+  },
+  {
+   "out": "media/gen/2027-01-02/cr_fibre.jpg",
+   "ok": true,
+   "bytes": 293705
+  }
+ ]
+}
